@@ -19,8 +19,8 @@ class GameVersion(str, Enum):
     @property
     def display_name(self) -> str:
         if self is GameVersion.JAPAN:
-            return "Japan (Japanese)"
-        return "Global (English)"
+            return "Japón (japonés)"
+        return "Global (inglés)"
 
     @property
     def window_title(self) -> str:

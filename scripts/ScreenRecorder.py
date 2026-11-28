@@ -256,14 +256,14 @@ class ScreenRecorder:
 
     def run(self):
         if not find_game_window():
-            print("[ERROR] No encuentro la ventana del juego. Ábrelo y vuelve a darle START.")
+            print("[ERROR] No encuentro la ventana del juego. Ábrelo y vuelve a darle INICIAR.")
             return 1
 
         info = self.write_session_info()
         print(f"Grabando en: {self.session_dir}")
         print(f"Ventana del juego: {info['capture_size']} px, escala DPI {info['dpi_scale']}")
         print("Haz tu recorrido en el juego. Se registran clics, arrastres, rueda y teclas especiales (Esc, Enter...).")
-        print("Las letras y números NO se graban. Pulsa STOP cuando termines.\n")
+        print("Las letras y números NO se graban. Pulsa DETENER cuando termines.\n")
 
         threads = [
             threading.Thread(target=self.saver_loop, daemon=True),

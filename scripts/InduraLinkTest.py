@@ -18,7 +18,7 @@ def main():
     if args.role == "anfitrion":
         server = LinkServer(args.port)
         server.start()
-        print("Escribe una de las IPs de arriba en la PC del invitado y pulsa START allí.")
+        print("Escribe una de las IPs de arriba en la PC del invitado y pulsa INICIAR allí.")
         print("Si Windows pregunta por el firewall, permite el acceso en redes PRIVADAS.\n")
         count = 0
         while True:

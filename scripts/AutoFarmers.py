@@ -358,143 +358,143 @@ APP_STYLESHEET = _make_stylesheet()
 # Farmer requirements displayed in the GUI.
 REQUIREMENTS = {
     "Indura Farmer": """
-<p>Farms Indura in real-time demon fights, playing the cards with its own fighter.</p>
+<p>Farmea Indura y juega las cartas con su propio peleador.</p>
 <p><strong>Modos:</strong><br>
 • <code>normal</code>: busca peleas en tiempo real (Join Real-time)<br>
 • <code>anfitrion</code> (cuenta 1): abre Indura, invita a tu único Favorito, se rinde y espera la señal del invitado<br>
 • <code>invitado</code> (cuenta 2): acepta la invitación, pelea y avisa al anfitrión (escribe su IP)<br>
 Prueba primero la conexión con la pestaña <em>Indura Enlace (prueba)</em>.</p>
-<p><strong>Indura Humans:</strong><br>
-• Team: SJW/Ban/Sho/Roxy/Freyr (pick any 3), any 4th (Mikasa preferred)<br>
+<p><strong>Indura con humanos:</strong><br>
+• Equipo: SJW/Ban/Sho/Roxy/Freyr (3 cualesquiera) y un 4º cualquiera (mejor Mikasa)<br>
     """,
     "Demon Farmer": """
-<p>If multiple demons are selected, the bot will rotate between them every 2h.</p>
-<p>Indura has its own tab: <strong>Indura Farmer</strong>.</p>
+<p>Si eliges varios demonios, el bot rota entre ellos cada 2 h.</p>
+<p>Indura tiene su propia pestaña: <strong>Indura Farmer</strong>.</p>
     """,
     "Bird Floor 4": """
-<p><strong>Requirements:</strong><br>
-• Any team, but best: Thor, G Tyr, Xion, Merlin/Milim Hel</p>
+<p><strong>Requisitos:</strong><br>
+• Cualquier equipo; el mejor: Thor, G Tyr, Xion, Merlin/Milim Hel</p>
     """,
     "Demonic Beast Rotation": """
-<p><strong>Requirements:</strong><br>
-• Select Bird, Deer, and/or Dogs<br>
-• Runs floors 1-3 once for each selected Demonic Beast, then returns to the Tavern<br>
-• Enable Repeat Rotation Indefinitely to loop through the selection until stopped</p>
+<p><strong>Requisitos:</strong><br>
+• Elige Bird, Deer y/o Dogs<br>
+• Hace los pisos 1-3 una vez por cada bestia elegida y luego vuelve a la taberna<br>
+• Activa "Repetir rotación sin fin" para repetir la selección hasta que lo detengas</p>
     """,
     "Deer Farmer": """
-<p><strong>Requirements:</strong><br>
+<p><strong>Requisitos:</strong><br>
 • Green Jorm, Thor, Red Freyr, Green Tyr/Green Hel<br>
-• NO SKULD</p>
+• SIN SKULD</p>
     """,
     "Deer Floor 4": """
-<p><strong>Requirements:</strong><br>
+<p><strong>Requisitos:</strong><br>
 • Green Jorm, Thor, Red Freyr, Green Tyr/Green Hel<br>
-• <strong>IMPORTANT</strong> (whale mode <strong>off</strong>): The bot is built around finishing <strong>Phase 1 in 3</strong> player turns.
-Tune your gear so you can guarantee that.<br>
-• NO SKULD</p>
+• <strong>IMPORTANTE</strong> (modo whale <strong>desactivado</strong>): el bot está pensado para terminar la
+<strong>fase 1 en 3</strong> turnos. Ajusta tu equipamiento para garantizarlo.<br>
+• SIN SKULD</p>
     """,
     "Deer Floor 4 Whale": """
-<p><strong>Requirements (Whale mode):</strong><br>
-• Same team as normal Deer Floor 4 — <em>not</em> the removed floors 1-3 whale comp<br>
-• Targets finishing <strong>Phase 1 in 1</strong> player turn<br>
-• Tune your gear/CC to support the aggressive opener<br>
-• <strong>IMPORTANT</strong>: NO SKULD</p>
+<p><strong>Requisitos (modo whale):</strong><br>
+• El mismo equipo que Deer Floor 4 normal, <em>no</em> el antiguo equipo whale de los pisos 1-3<br>
+• Busca terminar la <strong>fase 1 en 1</strong> turno<br>
+• Ajusta tu equipamiento/CC para aguantar la apertura agresiva<br>
+• <strong>IMPORTANTE</strong>: SIN SKULD</p>
     """,
     "Dogs Floor 4": """
-<p><strong>Requirements:</strong><br>
-• Escalin, Lillia/Cusack/Roxy(recommended), Nasiens, Thonar</p>
+<p><strong>Requisitos:</strong><br>
+• Escalin, Lillia/Cusack/Roxy (recomendado), Nasiens, Thonar</p>
     """,
     "Dogs Floor 4 Whale": """
-<p><strong>Whale mode</strong> (consider this a "beefy acc/units only"):<br>
-• Team: Escalin, DK Meli + Relic, OG B Gowther + Relic, Nasiens<br>
-• Links: Escalin > Roxy LR, DK Meli > Sabunak, OG B Gow > R Tarm, Nasi > NOT Esca UR<br>
-• Esca/Meli ATK Crit<br>
-• NB: Gowther MUST BE ATK DEF with a super set (14.5%+ all around)<br>
-• NB2: Nasi MUST BE HP DEF with 15% DEF rolls AND Orb and Belt MUST NOT HAVE A SINGLE HP ROLL. Put UC pieces.
-• NB3: Escalin must be on slot 3 or 4.
+<p><strong>Modo whale</strong> (solo para cuentas/unidades muy fuertes):<br>
+• Equipo: Escalin, DK Meli + reliquia, OG B Gowther + reliquia, Nasiens<br>
+• Enlaces: Escalin > Roxy LR, DK Meli > Sabunak, OG B Gow > R Tarm, Nasi > NO Esca UR<br>
+• Esca/Meli con ATK y crítico<br>
+• Nota: Gowther DEBE llevar ATK/DEF con un set muy bueno (14.5%+ en todo)<br>
+• Nota 2: Nasi DEBE llevar HP/DEF con DEF al 15%, y el orbe y el cinturón NO DEBEN tener NI UNA línea de HP. Usa piezas UC.
+• Nota 3: Escalin debe ir en la posición 3 o 4.
 </p>
     """,
     "Dogs Farmer": """
-<p><strong>Requirements:</strong><br>
-• Any team works</p>
+<p><strong>Requisitos:</strong><br>
+• Sirve cualquier equipo</p>
     """,
     "Snake Farmer": """
-<p><strong>Requirements:</strong><br>
-• Old Mael/Tristan, LR Liz, Freyja with relic, Red Marg</p>
+<p><strong>Requisitos:</strong><br>
+• Old Mael/Tristan, LR Liz, Freyja con reliquia, Red Marg</p>
     """,
     "Rat Farmer": """
-<p><strong>Requirements:</strong><br>
+<p><strong>Requisitos:</strong><br>
 • Red Jorm, LR Liz, Blue Valenti, King-Diane/EscaMerlin<br>
-• If using King-Diane, place them to the very right</p>
+• Si usas King-Diane, ponlos a la derecha del todo</p>
     """,
     "Snake Whale": """
-<p><strong>Requirements:</strong><br>
-• 16M+ CC • 6th Constellation (5th ok)<br>
-• Atk/Crit gear 14.5%+ (HP/Def for Nasiens)<br>
-• Team: Jinwoo, Nasiens, Cha Hae-In, Urek<br>
-• Links: Roxy on Jinwoo, UR Escanor on Nasiens, Tarm on Cha, Sab on Urek<br>
-• All relics + Cha must have lowest HP</p>
+<p><strong>Requisitos:</strong><br>
+• 16M+ de CC • 6ª constelación (vale la 5ª)<br>
+• Equipamiento de ATK/crítico 14.5%+ (HP/DEF para Nasiens)<br>
+• Equipo: Jinwoo, Nasiens, Cha Hae-In, Urek<br>
+• Enlaces: Roxy en Jinwoo, UR Escanor en Nasiens, Tarm en Cha, Sab en Urek<br>
+• Todas las reliquias, y Cha debe tener el HP más bajo</p>
     """,
     "Guild Boss Farmer": """
-<p><strong>Requirements:</strong><br>
-• Start the bot from within the fight itself<br>
-• Nasiens, Sigurd, SJW, Light Escanor (this order)<br>
-• Sariel link on SJW and Mael link on Light Escanor</p>
+<p><strong>Requisitos:</strong><br>
+• Inicia el bot desde dentro de la pelea<br>
+• Nasiens, Sigurd, SJW, Light Escanor (en este orden)<br>
+• Enlace de Sariel en SJW y de Mael en Light Escanor</p>
     """,
     "Demon King Farmer": """
 <p><strong>Hard</strong><br>
-• Team A: Skuld (att/crit), any 3 boosters<br>
-• Team B: Anything (not used)</p>
+• Equipo A: Skuld (ATK/crítico) y 3 potenciadores cualesquiera<br>
+• Equipo B: cualquiera (no se usa)</p>
 <p><strong>Hell</strong><br>
-• Team A: DK Meli, Cusack, Green Gelda, Green Melascula<br>
-• Team B: Skuld, Red Freyr, Red Skadi, Blue Matrona</p>
-<p><strong>Important:</strong> <em>Use Hell mode only to farm the SSR card</em></p>
+• Equipo A: DK Meli, Cusack, Green Gelda, Green Melascula<br>
+• Equipo B: Skuld, Red Freyr, Red Skadi, Blue Matrona</p>
+<p><strong>Importante:</strong> <em>usa el modo Hell solo para farmear la carta SSR</em></p>
     """,
     "Reroll Constellation": """
-<p><strong>Requirements:</strong><br>
-• Start from after having already rerolled the attribute you want at least once</p>
+<p><strong>Requisitos:</strong><br>
+• Empieza después de haber cambiado al menos una vez el atributo que quieres</p>
     """,
     "Accounts Farmer": """
-<p>This bot is for people who pilot multiple accounts.<br>
-In <code>config\\accounts.yaml</code>, fill the fields with the sync and passwords of each account.
-The <code>name</code> field can be any account identifier.
-The bot will then rotate through the multiple accounts by closing and re-opening the game.</p>
-<strong></p>Requirement:</strong><br>
-In the Netmarble Launcher, take a screenshot of the <code>"Run Game"</code> button, and replace
-the file <code>run_game.png</code> by it.
+<p>Este bot es para quien maneja varias cuentas.<br>
+En <code>config\\accounts.yaml</code>, rellena los campos con el código de sincronización y la contraseña de cada cuenta.
+El campo <code>name</code> puede ser cualquier nombre para identificar la cuenta.
+El bot irá rotando entre las cuentas cerrando y volviendo a abrir el juego.</p>
+<p><strong>Requisito:</strong><br>
+En el Netmarble Launcher, haz una captura del botón <code>"Run Game"</code> y reemplaza
+el archivo <code>run_game.png</code> por ella.
 </p>
     """,
     "Gold Farmer": """
-<p><strong>Requirements:</strong><br>
-• If you use skip tickets, make sure to have the <code>"Auto Use Settings"</code> option checked.</p>
+<p><strong>Requisitos:</strong><br>
+• Si usas tickets de salto, activa la opción <code>"Auto Use Settings"</code> del juego.</p>
     """,
     "Auto Clear Farmer": """
-<p>This Farmer will just spend as many skip tickets as you specify on any activity that allows so.</p>
+<p>Este farmer gasta los tickets de salto que le indiques en cualquier actividad que lo permita.</p>
     """,
     "Grabar pantalla": """
 <p><strong>Grabar pantalla</strong> registra tu recorrido en el juego para poder replicarlo en un farmer.</p>
 <p><strong>Cómo usarlo:</strong><br>
-• Abre el juego y pulsa START (la ventana se ajusta al tamaño del bot)<br>
+• Abre el juego y pulsa INICIAR (la ventana se ajusta al tamaño del bot)<br>
 • Haz tu recorrido normal en el juego: clics, arrastres, rueda del ratón, Esc<br>
-• Pulsa STOP cuando termines</p>
+• Pulsa DETENER cuando termines</p>
 <p>Se guarda en <code>scripts/recordings/&lt;fecha-hora&gt;/</code>: capturas del juego, los clics marcados
 y <code>events.jsonl</code> con cada acción. Las letras y números que escribas NO se graban.</p>
     """,
     "Indura Enlace (prueba)": """
 <p>Prueba la conexión entre las dos PCs de la estrategia Indura con 2 cuentas.</p>
 <p><strong>Cómo usarlo:</strong><br>
-• PC de la cuenta 1 (anfitrión): elige <code>anfitrion</code> y pulsa START. Anota su IP:<br>
+• PC de la cuenta 1 (anfitrión): elige <code>anfitrion</code> y pulsa INICIAR. Anota su IP:<br>
 &nbsp;&nbsp;– misma casa/red: la que empieza por 192.168. o 10.<br>
 &nbsp;&nbsp;– lugares distintos con Tailscale: la que empieza por 100. (o el nombre del equipo en Tailscale)<br>
-• PC de la cuenta 2 (invitado): elige <code>invitado</code>, escribe esa IP y pulsa START<br>
+• PC de la cuenta 2 (invitado): elige <code>invitado</code>, escribe esa IP y pulsa INICIAR<br>
 • Si Windows pregunta por el firewall en la PC anfitriona, permite redes privadas<br>
 • Máquinas virtuales: red en modo "Adaptador puente" (Bridged), o instala Tailscale dentro de la VM</p>
     """,
     "Daily Quests Farmer": """
-<p><strong>Requirements:</strong><br>
-• START runs daily quests immediately from the standard daily mission flow<br>
-• Start from the tavern/tasks context<br>
-• Daily PVP can be enabled or disabled with the checkbox above</p>
+<p><strong>Requisitos:</strong><br>
+• INICIAR hace las misiones diarias de inmediato, con el flujo normal de misiones<br>
+• Empieza desde la taberna o la pantalla de tareas<br>
+• Puedes activar o desactivar el PVP diario con la casilla de arriba</p>
     """,
 }
 
@@ -550,7 +550,7 @@ def get_farmer_display_content(farmer_name: str, whale_enabled: bool = False) ->
 DAILY_PVP_ARG = {
     "name": "--daily-pvp",
     "false_name": "--no-daily-pvp",
-    "label": "Daily PVP",
+    "label": "PVP diario",
     "type": "checkbox",
     "default": True,
 }
@@ -564,14 +564,14 @@ FARMERS = [
         "args": [
             {
                 "name": "--indura-diff",
-                "label": "Indura Difficulty",
+                "label": "Dificultad de Indura",
                 "type": "dropdown",
                 "choices": ["extreme", "hell", "chaos"],
                 "default": "chaos",
             },
             {
                 "name": "--indura-team",
-                "label": "Indura Team",
+                "label": "Equipo de Indura",
                 "type": "dropdown",
                 "choices": ["fairies", "humans"],
                 "default": "humans",
@@ -600,12 +600,12 @@ FARMERS = [
             },
             {
                 "name": "--time-to-sleep",
-                "label": "Wait before Accept (s)",
+                "label": "Espera antes de aceptar (s)",
                 "type": "text",
                 "default": "9.3",
                 "visible_when": {"--mode": ["normal"]},  # Only for real-time invites
             },
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -616,14 +616,14 @@ FARMERS = [
         "args": [
             {
                 "name": "--demons-to-farm",
-                "label": "Demons to Farm",
+                "label": "Demonios a farmear",
                 "type": "multiselect",
                 "choices": ["og_demon", "bell_demon", "red_demon", "gray_demon", "crimson_demon"],
                 "labels": ["OG Demon", "Bell Demon", "Red Demon", "Gray Demon", "Crimson Demon"],
                 "default": ["og_demon"],
             },
-            {"name": "--time-to-sleep", "label": "Wait before Accept (s)", "type": "text", "default": "9.3"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--time-to-sleep", "label": "Espera antes de aceptar (s)", "type": "text", "default": "9.3"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -631,7 +631,7 @@ FARMERS = [
         "name": "Guild Boss Farmer",
         "script": "GuildBossFarmer.py",
         "args": [
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -639,8 +639,8 @@ FARMERS = [
         "name": "Bird Farmer",
         "script": "BirdFarmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -648,9 +648,9 @@ FARMERS = [
         "name": "Bird Floor 4",
         "script": "BirdFloor4Farmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--extra-clears", "label": "Extra Clears", "type": "text", "default": "0"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--extra-clears", "label": "Repeticiones extra", "type": "text", "default": "0"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -658,8 +658,8 @@ FARMERS = [
         "name": "Deer Farmer",
         "script": "DeerFarmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -667,19 +667,19 @@ FARMERS = [
         "name": "Deer Floor 4",
         "script": "DeerFloor4Farmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--extra-clears", "label": "Extra Clears", "type": "text", "default": "0"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--extra-clears", "label": "Repeticiones extra", "type": "text", "default": "0"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
-            {"name": "--whale", "label": "Whale mode", "type": "checkbox", "default": False},
+            {"name": "--whale", "label": "Modo whale", "type": "checkbox", "default": False},
         ],
     },
     {
         "name": "Dogs Farmer",
         "script": "DogsFarmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -687,29 +687,29 @@ FARMERS = [
         "name": "Dogs Floor 4",
         "script": "DogsFloor4Farmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--extra-clears", "label": "Extra Clears", "type": "text", "default": "0"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--extra-clears", "label": "Repeticiones extra", "type": "text", "default": "0"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
-            {"name": "--whale", "label": "Whale mode", "type": "checkbox", "default": False},
+            {"name": "--whale", "label": "Modo whale", "type": "checkbox", "default": False},
         ],
     },
     {
         "name": "Snake Farmer",
         "script": "SnakeFarmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
-            {"name": "--whale", "label": "Whale mode", "type": "checkbox", "default": False},
+            {"name": "--whale", "label": "Modo whale", "type": "checkbox", "default": False},
         ],
     },
     {
         "name": "Rat Farmer",
         "script": "RatFarmer.py",
         "args": [
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "inf"},
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "inf"},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -719,7 +719,7 @@ FARMERS = [
         "args": [
             {
                 "name": "--beasts-to-farm",
-                "label": "Beasts to Farm",
+                "label": "Bestias a farmear",
                 "type": "multiselect",
                 "choices": ["bird", "deer", "dogs"],
                 "labels": ["Bird", "Deer", "Dogs"],
@@ -727,11 +727,11 @@ FARMERS = [
             },
             {
                 "name": "--repeat-rotation",
-                "label": "Repeat Rotation Indefinitely",
+                "label": "Repetir rotación sin fin",
                 "type": "checkbox",
                 "default": False,
             },
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -741,12 +741,12 @@ FARMERS = [
         "args": [
             {
                 "name": "--dk-diff",
-                "label": "Difficulty",
+                "label": "Dificultad",
                 "type": "dropdown",
                 "choices": ["hard", "hell"],
                 "default": "hard",
             },
-            {"name": "--num-clears", "label": "Num clears", "type": "text", "default": "10"},
+            {"name": "--num-clears", "label": "Número de repeticiones", "type": "text", "default": "10"},
         ],
     },
     {
@@ -755,26 +755,26 @@ FARMERS = [
         "args": [
             {
                 "name": "--difficulty",
-                "label": "Difficulty",
+                "label": "Dificultad",
                 "type": "dropdown",
                 "choices": ["hard", "extreme", "hell", "challenge"],
                 "default": "hell",
             },
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "20"},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "20"},
         ],
     },
     {
         "name": "Gold Farmer",
         "script": "GoldFarmer.py",
         "args": [
-            {"name": "--use-skip-tickets", "label": "Use skip tickets", "type": "checkbox", "default": False},
+            {"name": "--use-skip-tickets", "label": "Usar tickets de salto", "type": "checkbox", "default": False},
             {
                 "name": "--max-skip-tickets-to-use",
-                "label": "Max skip tickets to use",
+                "label": "Máximo de tickets de salto",
                 "type": "text",
                 "default": "inf",
             },
-            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            {"name": "--do-dailies", "label": "Hacer diarias (2am PST)", "type": "checkbox", "default": True},
             DAILY_PVP_ARG,
         ],
     },
@@ -784,12 +784,12 @@ FARMERS = [
         "args": [
             {
                 "name": "--difficulty",
-                "label": "Difficulty",
+                "label": "Dificultad",
                 "type": "dropdown",
                 "choices": ["extreme", "hell", "challenge"],
                 "default": "hell",
             },
-            {"name": "--clears", "label": "Clears", "type": "text", "default": "20"},
+            {"name": "--clears", "label": "Repeticiones", "type": "text", "default": "20"},
         ],
     },
     {
@@ -799,12 +799,12 @@ FARMERS = [
         "args": [
             {
                 "name": "--min-chest-type",
-                "label": "Min chest type",
+                "label": "Cofre mínimo",
                 "type": "dropdown",
                 "choices": ["bronze", "silver", "gold"],
                 "default": "bronze",
             },
-            {"name": "--chest-detection-count", "label": "Chest Detection Retry Count", "type": "text", "default": "3"},
+            {"name": "--chest-detection-count", "label": "Reintentos al detectar cofre", "type": "text", "default": "3"},
         ],
     },
     {
@@ -818,13 +818,13 @@ FARMERS = [
         "name": "Accounts Farmer",
         "script": "AccountsFarmer.py",
         "args": [
-            # {"name": "--do-weeklies", "label": "Do Weeklies", "type": "checkbox", "default": False},
+            # {"name": "--do-weeklies", "label": "Hacer semanales", "type": "checkbox", "default": False},
         ],
     },
     {
         "name": "Reroll Constellation",
         "script": "RerollConstellation.py",
-        "args": [{"name": "--max-rerolls", "label": "Max rerolls", "type": "text", "default": "50"}],
+        "args": [{"name": "--max-rerolls", "label": "Máximo de cambios", "type": "text", "default": "50"}],
     },
     {
         "name": "Boss Battle Farmer",
@@ -834,7 +834,7 @@ FARMERS = [
     {
         "name": "Auto Clear Farmer",
         "script": "AutoClearFarmer.py",
-        "args": [{"name": "--max-tickets", "label": "Max tickets", "type": "text", "default": "50"}],
+        "args": [{"name": "--max-tickets", "label": "Máximo de tickets", "type": "text", "default": "50"}],
     },
     {
         "name": "Indura Enlace (prueba)",
@@ -1015,7 +1015,7 @@ class FarmerController(QObject):
         self.process.start(sys.executable, ["-u", script_path] + args)
         self._cleanup_pause_flag()
         self._append_output(
-            f"<color=#10b981>Started {self.farmer['name']} for {game_version.display_name} with:\n"
+            f"<color=#10b981>Iniciado {self.farmer['name']} para {game_version.display_name} con:\n"
             f"{' '.join([sys.executable, '-u', script_path] + display_args)}\n</color>"
         )
         self._output_timer.start(100)
@@ -1036,7 +1036,7 @@ class FarmerController(QObject):
                 pass
             proc.deleteLater()
         self._after_stop()
-        self._append_output("\nProcess stopped.\n")
+        self._append_output("\nProceso detenido.\n")
         self.running_changed.emit(False, 0)
         self._emit_status_snapshot()
 
@@ -1054,11 +1054,11 @@ class FarmerController(QObject):
                 self.paused = True
                 self._pause_start_time = time.monotonic()
                 self._uptime_timer.stop()
-                self._append_output(f"<color=#f59e0b>[PAUSED] Created pause flag at {flag_path}\n</color>")
+                self._append_output(f"<color=#f59e0b>[PAUSADO] Bot en pausa (archivo de pausa: {flag_path})\n</color>")
                 self.paused_changed.emit(True)
                 self._emit_status_snapshot()
             except Exception as e:
-                self._append_output(f"[ERROR] Failed to create pause flag: {e}\n")
+                self._append_output(f"[ERROR] No se pudo pausar el bot: {e}\n")
                 self.error_occurred.emit(str(e))
         else:
             try:
@@ -1070,12 +1070,12 @@ class FarmerController(QObject):
                     self._session_start_time += time.monotonic() - self._pause_start_time
                     self._pause_start_time = None
                 self._uptime_timer.start(1000)
-                self._append_output("<color=#10b981>[RESUMED] Removed pause flag\n</color>")
+                self._append_output("<color=#10b981>[REANUDADO] Bot reanudado\n</color>")
                 self.paused_changed.emit(False)
                 self.session_progress_changed.emit()
                 self._emit_status_snapshot()
             except Exception as e:
-                self._append_output(f"[ERROR] Failed to remove pause flag: {e}\n")
+                self._append_output(f"[ERROR] No se pudo reanudar el bot: {e}\n")
                 self.error_occurred.emit(str(e))
 
     def clear_output(self):
@@ -1084,7 +1084,7 @@ class FarmerController(QObject):
         if self._session_start_time is not None:
             self._session_start_time = time.monotonic()
             self.session_progress_changed.emit()
-        self._append_output("\nOutput cleared.\n")
+        self._append_output("\nSalida borrada.\n")
 
     def resize_window(self):
         from utilities.capture_window import capture_window, resize_7ds_window
@@ -1094,12 +1094,12 @@ class FarmerController(QObject):
                 screenshot, _ = capture_window()
                 screenshot_shape = screenshot.shape[:2]
                 self._append_output(
-                    f"[SUCCESS] 7DS window resized successfully! Screenshot shape: {screenshot_shape}\n"
+                    f"[ÉXITO] Ventana del juego ajustada correctamente. Tamaño de captura: {screenshot_shape}\n"
                 )
             except Exception as e:
-                self._append_output(f"[SUCCESS] 7DS window resized successfully! (could not read shape: {e})\n")
+                self._append_output(f"[ÉXITO] Ventana del juego ajustada correctamente (no se pudo leer el tamaño: {e})\n")
         else:
-            self._append_output("[WARNING] Failed to resize 7DS window. Continuing with current window size...\n")
+            self._append_output("[AVISO] No se pudo ajustar la ventana del juego. Se sigue con el tamaño actual...\n")
         time.sleep(0.5)
 
     def handle_stdout(self):
@@ -1122,7 +1122,7 @@ class FarmerController(QObject):
         self.process = None
         self._after_stop()
         if not expected_stop:
-            self._append_output("\nProcess finished.\n")
+            self._append_output("\nProceso terminado.\n")
             self.running_changed.emit(False, 0)
         self._emit_status_snapshot()
 
@@ -1287,6 +1287,12 @@ PASSWORD_CLI_SCRIPTS = frozenset(
 )
 
 
+# Project links shown in the About tab (the UPDATE button pulls from this repository: git remote "origin")
+PROJECT_NAME = "NazunFarm"
+PROJECT_REPO_URL = "https://github.com/D4rkCS/NazunFarm"
+PROJECT_GIT_URL = "https://github.com/D4rkCS/NazunFarm.git"
+
+
 class AboutTab(QWidget):
     update_started = pyqtSignal()
     update_finished = pyqtSignal()
@@ -1318,14 +1324,14 @@ class AboutTab(QWidget):
         ),
         ("Rat Farmer", ("ratfarmer.py", "rat_farming", "rat_fighter", "rat_fighting", "rat_utilities", "/rat/")),
         ("Gold Farmer", ("goldfarmer.py", "gold_farming", "gold_dungeon", "gold_card")),
-        ("Vision Images", ("vision_images.py",)),
-        ("Vision", ("vision.py", "pattern_match_strategies.py", "feature_extractors.py")),
-        ("GUI", ("autofarmers.py", "gui_images/")),
-        ("Configuration", ("scripts/config/", ".yaml")),
-        ("Dependencies", ("requirements.txt",)),
-        ("Utilities", ("scripts/utilities/",)),
-        ("Images", ("scripts/images/",)),
-        ("Documentation", ("readme", ".md")),
+        ("Imágenes de visión", ("vision_images.py",)),
+        ("Visión", ("vision.py", "pattern_match_strategies.py", "feature_extractors.py")),
+        ("Interfaz", ("autofarmers.py", "gui_images/")),
+        ("Configuración", ("scripts/config/", ".yaml")),
+        ("Dependencias", ("requirements.txt",)),
+        ("Utilidades", ("scripts/utilities/",)),
+        ("Imágenes", ("scripts/images/",)),
+        ("Documentación", ("readme", ".md")),
     )
 
     def __init__(self, restart_safe_supplier=None, parent=None):
@@ -1360,13 +1366,13 @@ class AboutTab(QWidget):
         title_layout.setSpacing(5)
 
         # Main title
-        title = QLabel("🚀 AutoFarmers — 7DS Grand Cross")
+        title = QLabel(f"🚀 {PROJECT_NAME} — 7DS Grand Cross")
         title.setFont(QFont("Consolas", 18, QFont.Bold))
         title.setAlignment(Qt.AlignCenter)
         title_layout.addWidget(title)
 
         # Tagline
-        tagline = QLabel("Automate the grind. Save your time.")
+        tagline = QLabel("Automatiza el farmeo. Ahorra tu tiempo.")
         tagline.setFont(QFont("Consolas", 12))
         tagline.setAlignment(Qt.AlignCenter)
         tagline.setStyleSheet(f"color: {C['muted']}; font-style: italic;")
@@ -1415,7 +1421,7 @@ class AboutTab(QWidget):
                     break
 
         if not image_loaded:
-            img_label.setText("🖼️ AutoFarmers GUI\n(Image not found)")
+            img_label.setText("🖼️ Interfaz de NazunFarm\n(imagen no encontrada)")
             img_label.setFixedSize(640, 360)
             img_label.setStyleSheet(
                 f"border: 1px solid {C['border']}; background: {C['panel2']}; color: {C['dark']}; border-radius: 8px; font-size: 14px;"
@@ -1437,7 +1443,7 @@ class AboutTab(QWidget):
         btn_layout.addStretch(1)
 
         # Update button (primary)
-        self.update_btn = QPushButton("🔄 UPDATE")
+        self.update_btn = QPushButton("🔄 ACTUALIZAR")
         self.update_btn.setStyleSheet(
             f"background-color: {C['accent']}; color: white; font-weight: bold; padding: 8px 16px;"
         )
@@ -1447,14 +1453,8 @@ class AboutTab(QWidget):
         # GitHub button
         github_btn = QPushButton("🐙 GitHub")
         github_btn.setStyleSheet(f"background-color: {C['dark']}; color: white; font-weight: bold; padding: 8px 16px;")
-        github_btn.clicked.connect(lambda: self.open_url("https://github.com/PhantomPilots/AutoFarming"))
+        github_btn.clicked.connect(lambda: self.open_url(PROJECT_REPO_URL))
         btn_layout.addWidget(github_btn)
-
-        # Discord button
-        discord_btn = QPushButton("💬 Discord")
-        discord_btn.setStyleSheet("background-color: #7289DA; color: white; font-weight: bold; padding: 8px 16px;")
-        discord_btn.clicked.connect(lambda: self.open_url("https://discord.gg/En2Wm6a5RV"))
-        btn_layout.addWidget(discord_btn)
 
         btn_layout.addStretch(1)
         layout.addLayout(btn_layout)
@@ -1467,8 +1467,9 @@ class AboutTab(QWidget):
         desc_label.setAlignment(Qt.AlignLeft)
         desc_label.setText(
             """
-<h3>🎮 AutoFarmers for 7DS Grand Cross</h3>
-<p>Automate your farming in Seven Deadly Sins: Grand Cross with this collection of specialized bots.</p>
+<h3>🎮 NazunFarm para 7DS Grand Cross</h3>
+<p>Colección de bots para automatizar el farmeo en Seven Deadly Sins: Grand Cross,
+con farmeo de Indura con 2 cuentas (anfitrión e invitado) conectadas por red o Tailscale.</p>
         """
         )
         desc_label.setStyleSheet(f"font-size: 13px; color: {C['dim']}; line-height: 1.4;")
@@ -1483,11 +1484,12 @@ class AboutTab(QWidget):
         farmers_label.setAlignment(Qt.AlignTop)
         farmers_label.setText(
             """
-<p><strong>Available Farmers:</strong><br>
-• Demon, Bird, Deer, Snake, Dogs farming<br>
-• Final Boss and boss battle farming<br>
-• Account management and daily quests<br>
-• Equipment farming and constellation rerolls</p>
+<p><strong>Farmers disponibles:</strong><br>
+• Indura: tiempo real, o 2 cuentas (anfitrión / invitado)<br>
+• Demon, Bird, Deer, Snake, Dogs<br>
+• Final Boss y Boss Battle<br>
+• Varias cuentas y misiones diarias<br>
+• Equipamiento y cambio de constelación</p>
         """
         )
         farmers_label.setStyleSheet(f"font-size: 13px; color: {C['dim']}; line-height: 1.4;")
@@ -1499,11 +1501,11 @@ class AboutTab(QWidget):
         req_label.setAlignment(Qt.AlignTop)
         req_label.setText(
             """
-<p><strong>⚙️ Requirements:</strong><br>
-• Official 7DS PC Beta Client<br>
-• Portrait mode (disable landscape)<br>
-• Game set to English<br>
-• Disable all game notifications</p>
+<p><strong>⚙️ Requisitos:</strong><br>
+• Cliente oficial de 7DS para PC<br>
+• Modo vertical (desactiva el horizontal)<br>
+• Juego en inglés<br>
+• Desactiva todas las notificaciones del juego</p>
         """
         )
         req_label.setStyleSheet(f"font-size: 13px; color: {C['dim']}; line-height: 1.4;")
@@ -1516,8 +1518,12 @@ class AboutTab(QWidget):
         cta_label.setWordWrap(True)
         cta_label.setAlignment(Qt.AlignCenter)
         cta_label.setText(
-            "<p><em>Open a farmer tab to set it up and run it. Questions? Our Discord community can help.</em></p>"
+            "<p><em>Abre la pestaña de un farmer para configurarlo y ejecutarlo. "
+            "Las actualizaciones (botón ACTUALIZAR) se descargan de "
+            f"<a href='{PROJECT_REPO_URL}' style='color: {C['accent']};'>github.com/D4rkCS/{PROJECT_NAME}</a>.</em></p>"
+            "<p style='font-size: 11px;'>Basado en AutoFarming de PhantomPilots (licencia MIT).</p>"
         )
+        cta_label.setOpenExternalLinks(True)
         cta_label.setStyleSheet(f"font-size: 13px; color: {C['dim']}; line-height: 1.4; font-style: italic;")
         layout.addWidget(cta_label)
 
@@ -1531,7 +1537,7 @@ class AboutTab(QWidget):
         self.update_btn.setEnabled(False)
         self.update_started.emit()
         self._reset_update_summary()
-        self.status_label.setText("🔄 Checking which version you have...")
+        self.status_label.setText("🔄 Comprobando qué versión tienes...")
 
         self.run_process("git", ["rev-parse", "HEAD"], self.after_pre_update_head, capture_output=True)
 
@@ -1540,23 +1546,48 @@ class AboutTab(QWidget):
         try:
             QDesktopServices.openUrl(QUrl(url))
             if "github" in url.lower():
-                self.status_label.setText("🐙 Opening GitHub repository...")
+                self.status_label.setText("🐙 Abriendo el repositorio en GitHub...")
             elif "discord" in url.lower():
-                self.status_label.setText("💬 Opening Discord invite...")
+                self.status_label.setText("💬 Abriendo Discord...")
             else:
-                self.status_label.setText(f"🌐 Opening {url}...")
+                self.status_label.setText(f"🌐 Abriendo {url}...")
 
             # Clear status after 2 seconds
             QTimer.singleShot(2000, lambda: self.status_label.setText(""))
         except Exception as e:
-            self.status_label.setText(f"❌ Failed to open URL: {e}")
+            self.status_label.setText(f"❌ No se pudo abrir el enlace: {e}")
 
     def after_pre_update_head(self, exit_code):
         """Capture the current revision before applying updates."""
         if exit_code == 0:
             self._pre_update_head = self._last_process_output.strip()
 
-        self.status_label.setText("🔄 Running 'git stash'...")
+        # Updates always come from this project's repository, whatever remote this copy was cloned from
+        self.run_process("git", ["remote", "get-url", "origin"], self.after_origin_url, capture_output=True)
+
+    def after_origin_url(self, exit_code):
+        """Keep 'origin' if it already is our repository (any URL form, e.g. SSH); otherwise point it there."""
+        if exit_code == 0 and f"d4rkcs/{PROJECT_NAME.lower()}" in self._last_process_output.lower():
+            self._start_stash()
+            return
+        self.status_label.setText(f"🔄 Apuntando las actualizaciones a {PROJECT_NAME}...")
+        if exit_code == 0:
+            self.run_process("git", ["remote", "set-url", "origin", PROJECT_GIT_URL], self.after_origin_set)
+        else:
+            self.run_process("git", ["remote", "add", "origin", PROJECT_GIT_URL], self.after_origin_set)
+
+    def after_origin_set(self, exit_code):
+        """Fetch the new origin and record its default branch, so the recovery reset has a target."""
+        if exit_code != 0:
+            self.status_label.setText(f"❌ No se pudo apuntar las actualizaciones a {PROJECT_REPO_URL}")
+            self._finish_update(clear_status=False)
+            return
+        self.run_process("git", ["fetch", "origin"], lambda _code: self.run_process(
+            "git", ["remote", "set-head", "origin", "-a"], lambda _c: self._start_stash()
+        ))
+
+    def _start_stash(self):
+        self.status_label.setText("🔄 Guardando tus cambios locales (git stash)...")
         self.run_process("git", ["stash"], self.after_stash)
 
     def after_stash(self, exit_code):
@@ -1568,7 +1599,7 @@ class AboutTab(QWidget):
         # Stash successful, now run git pull
         self._pre_update_gui_hash = self._compute_file_hash(self.gui_file_path)
         self._pre_update_requirements_hash = self._compute_file_hash(self.requirements_file_path)
-        self.status_label.setText("🔄 Running 'git pull'...")
+        self.status_label.setText("🔄 Descargando la actualización (git pull)...")
         self.run_process("git", ["pull"], self.after_pull)
 
     def after_pull(self, exit_code):
@@ -1585,13 +1616,13 @@ class AboutTab(QWidget):
             self._pre_update_gui_hash = self._compute_file_hash(self.gui_file_path)
             self._pre_update_requirements_hash = self._compute_file_hash(self.requirements_file_path)
 
-        self.status_label.setText("🔄 Normal update failed; restoring official version...")
+        self.status_label.setText("🔄 La actualización normal falló; restaurando la versión oficial...")
         self.run_process("git", ["fetch", "--prune"], self.after_recovery_fetch)
 
     def after_recovery_fetch(self, exit_code):
         """Resolve the configured upstream only after its remote state is fresh."""
         if exit_code != 0:
-            self._fail_update_recovery("Unable to download the official version; check your connection and repository")
+            self._fail_update_recovery("No se pudo descargar la versión oficial; revisa tu conexión y el repositorio")
             return
 
         self.run_process(
@@ -1618,7 +1649,7 @@ class AboutTab(QWidget):
         if exit_code == 0 and self._reset_to_recovery_commit(self._last_process_output):
             return
 
-        self._fail_update_recovery("Unable to identify the official update branch")
+        self._fail_update_recovery("No se pudo identificar la rama oficial de actualizaciones")
 
     def _reset_to_recovery_commit(self, output):
         """Validate a resolved commit ID and start the destructive reset."""
@@ -1626,7 +1657,7 @@ class AboutTab(QWidget):
         if not re.fullmatch(r"[0-9a-fA-F]{40,64}", commit):
             return False
 
-        self.status_label.setText("🔄 Normal update failed; restoring official version...")
+        self.status_label.setText("🔄 La actualización normal falló; restaurando la versión oficial...")
         self.run_process("git", ["reset", "--hard", commit], self.after_recovery_reset)
         return True
 
@@ -1634,7 +1665,7 @@ class AboutTab(QWidget):
         """Resume the normal post-update workflow after a successful reset."""
         if exit_code != 0:
             self._fail_update_recovery(
-                "Unable to restore the official version; the repository may be locked or damaged"
+                "No se pudo restaurar la versión oficial; el repositorio puede estar bloqueado o dañado"
             )
             return
 
@@ -1647,7 +1678,7 @@ class AboutTab(QWidget):
 
     def _start_post_update_summary(self):
         """Enter the shared post-pull/reset summary workflow."""
-        self.status_label.setText("🔄 Summarizing what you just downloaded...")
+        self.status_label.setText("🔄 Resumiendo lo que se descargó...")
         self.run_process("git", ["rev-parse", "HEAD"], self.after_post_update_head, capture_output=True)
 
     def after_post_update_head(self, exit_code):
@@ -1713,7 +1744,7 @@ class AboutTab(QWidget):
         """Handle completion of the requirements install step."""
         if exit_code != 0:
             self.status_label.setText(
-                "❌ Requirements install failed; please run python -m pip install -r requirements.txt"
+                "❌ Falló la instalación de complementos; ejecuta python -m pip install -r requirements.txt"
             )
             self._finish_update(clear_status=False)
             return
@@ -1742,7 +1773,7 @@ class AboutTab(QWidget):
         self.update_process.start(program, args)
 
         if not self.update_process.waitForStarted(3000):
-            self.status_label.setText(f"❌ Failed to start {program}")
+            self.status_label.setText(f"❌ No se pudo ejecutar {program}")
             self.update_process = None
             self._capture_process_output = False
             self._process_output = bytearray()
@@ -1807,7 +1838,7 @@ class AboutTab(QWidget):
         for area, patterns in self._UPDATE_AREA_PATTERNS:
             if any(pattern in normalized_path for pattern in patterns):
                 return area
-        return "Other"
+        return "Otros"
 
     def _show_update_summary_dialog(self):
         """Show a compact summary for successful updates."""
@@ -1815,11 +1846,11 @@ class AboutTab(QWidget):
             return
 
         parts = ["What changed most recently:"]
-        parts.append(self._latest_update_message or "No short description was available for this download.")
+        parts.append(self._latest_update_message or "Esta descarga no trae una descripción corta.")
 
         if self._changed_update_areas:
             parts.append("")
-            parts.append("Changed areas:")
+            parts.append("Partes que cambiaron:")
             visible_areas = self._changed_update_areas[: self._MAX_CHANGED_AREAS_SHOWN]
             parts.extend(f"• {area}" for area in visible_areas)
             hidden_area_count = len(self._changed_update_areas) - len(visible_areas)
@@ -1829,10 +1860,10 @@ class AboutTab(QWidget):
 
         if self._update_count > 0:
             parts.append("")
-            update_word = "update" if self._update_count == 1 else "updates"
-            parts.append(f"This download contains {self._update_count} {update_word}.")
+            update_word = "actualización" if self._update_count == 1 else "actualizaciones"
+            parts.append(f"Esta descarga incluye {self._update_count} {update_word}.")
 
-        QMessageBox.information(self, "You're up to date", "\n".join(parts))
+        QMessageBox.information(self, "Ya estás al día", "\n".join(parts))
 
     def _handle_post_pull_completion(self):
         """Handle post-pull decisions, including requirements install and restart."""
@@ -1850,7 +1881,7 @@ class AboutTab(QWidget):
         )
 
         if requirements_changed:
-            self.status_label.setText("🔄 Installing updated add-ons (Python packages)...")
+            self.status_label.setText("🔄 Instalando complementos actualizados (paquetes de Python)...")
             self.run_process(
                 sys.executable,
                 ["-m", "pip", "install", "-r", self.requirements_file_path],
@@ -1865,19 +1896,19 @@ class AboutTab(QWidget):
         self._show_update_summary_dialog()
 
         if not self._pending_gui_changed:
-            self.status_label.setText("✅ Update complete")
+            self.status_label.setText("✅ Actualización completa")
             self._finish_update()
             return
 
         if not self._restart_safe_supplier():
-            self.status_label.setText("✅ Update complete - restart required because AutoFarmers.py changed")
+            self.status_label.setText("✅ Actualización completa: reinicia la interfaz, porque AutoFarmers.py cambió")
             self._finish_update(clear_status=False)
             return
 
-        self.status_label.setText("✅ Update complete - restarting GUI...")
+        self.status_label.setText("✅ Actualización completa: reiniciando la interfaz...")
         self._finish_update(clear_status=False)
         if not _restart_application():
-            self.status_label.setText("✅ Update complete - GUI restart failed; please reopen manually")
+            self.status_label.setText("✅ Actualización completa: no se pudo reiniciar la interfaz; ábrela de nuevo a mano")
             return
         QApplication.instance().quit()
 
@@ -1907,18 +1938,18 @@ class SettingsTab(QWidget):
         layout.setSpacing(14)
 
         intro = QLabel(
-            "<strong>Settings</strong> — fill in what you need, then click <strong>Save</strong>. "
-            "<strong>Load saved</strong> puts back whatever was last saved (drops unsaved edits)."
+            "<strong>Ajustes</strong>: rellena lo que necesites y pulsa <strong>Guardar</strong>. "
+            "<strong>Cargar guardado</strong> recupera lo último que guardaste (descarta los cambios sin guardar)."
         )
         intro.setWordWrap(True)
         layout.addWidget(intro)
 
-        ntfy_group = QGroupBox("Phone notifications")
+        ntfy_group = QGroupBox("Notificaciones al celular")
         ntfy_outer = QVBoxLayout()
         help_ntfy = QLabel(
-            "Install the free ntfy app on your phone and create a topic. "
-            "Type the <em>same</em> topic name here. Leave blank to turn phone alerts off. "
-            "Pick something long and random so only you get the messages."
+            "Instala la app gratuita ntfy en tu celular y crea un tema (topic). "
+            "Escribe aquí el <em>mismo</em> nombre de tema. Déjalo vacío para no recibir avisos. "
+            "Usa un nombre largo y aleatorio para que solo tú recibas los mensajes."
         )
         help_ntfy.setWordWrap(True)
         help_ntfy.setStyleSheet(f"color: {C['muted']};")
@@ -1927,14 +1958,14 @@ class SettingsTab(QWidget):
         topic_row = QHBoxLayout()
         topic_row.addWidget(QLabel("Topic:"))
         self.topic_edit = QLineEdit()
-        self.topic_edit.setPlaceholderText("e.g. 7ds_farmer_myname_abc123")
+        self.topic_edit.setPlaceholderText("p. ej. 7ds_farmer_minombre_abc123")
         topic_row.addWidget(self.topic_edit)
         ntfy_outer.addLayout(topic_row)
 
         ntfy_btn_row = QHBoxLayout()
-        ntfy_open_btn = QPushButton("Open ntfy (get the app)")
+        ntfy_open_btn = QPushButton("Abrir ntfy (descargar la app)")
         ntfy_open_btn.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://ntfy.sh/")))
-        self.test_notif_btn = QPushButton("Send test notification")
+        self.test_notif_btn = QPushButton("Enviar notificación de prueba")
         self.test_notif_btn.clicked.connect(self.on_test_notification)
         ntfy_btn_row.addWidget(ntfy_open_btn)
         ntfy_btn_row.addWidget(self.test_notif_btn)
@@ -1943,14 +1974,14 @@ class SettingsTab(QWidget):
         ntfy_group.setLayout(ntfy_outer)
         layout.addWidget(ntfy_group)
 
-        stuck_group = QGroupBox("If the bot seems stuck")
+        stuck_group = QGroupBox("Si el bot parece atascado")
         stuck_form = QFormLayout()
 
         self.stuck_spin = QSpinBox()
         self.stuck_spin.setRange(0, 1440)
         self.stuck_spin.setSuffix(" min")
-        stuck_form.addRow("How long before warning you:", self.stuck_spin)
-        stuck_hint = QLabel("0 = off (no stuck warnings).")
+        stuck_form.addRow("Tiempo antes de avisarte:", self.stuck_spin)
+        stuck_hint = QLabel("0 = desactivado (sin avisos de atasco).")
         stuck_hint.setWordWrap(True)
         stuck_hint.setStyleSheet(f"color: {C['muted']}; font-size: 13px;")
         stuck_form.addRow("", stuck_hint)
@@ -1958,16 +1989,16 @@ class SettingsTab(QWidget):
         self.cooldown_spin = QSpinBox()
         self.cooldown_spin.setRange(0, 120)
         self.cooldown_spin.setSuffix(" min")
-        stuck_form.addRow("Space between repeat warnings:", self.cooldown_spin)
-        cd_hint = QLabel("Won't ping faster than about every 30 seconds.")
+        stuck_form.addRow("Tiempo entre avisos repetidos:", self.cooldown_spin)
+        cd_hint = QLabel("No avisará más de una vez cada 30 segundos aprox.")
         cd_hint.setWordWrap(True)
         cd_hint.setStyleSheet(f"color: {C['muted']}; font-size: 13px;")
         stuck_form.addRow("", cd_hint)
 
         self.max_notif_spin = QSpinBox()
         self.max_notif_spin.setRange(0, 50)
-        stuck_form.addRow("Max warnings per stuck episode:", self.max_notif_spin)
-        max_hint = QLabel("0 = no warnings for that episode.")
+        stuck_form.addRow("Máximo de avisos por atasco:", self.max_notif_spin)
+        max_hint = QLabel("0 = ningún aviso para ese atasco.")
         max_hint.setWordWrap(True)
         max_hint.setStyleSheet(f"color: {C['muted']}; font-size: 13px;")
         stuck_form.addRow("", max_hint)
@@ -1975,25 +2006,25 @@ class SettingsTab(QWidget):
         stuck_group.setLayout(stuck_form)
         layout.addWidget(stuck_group)
 
-        daily_group = QGroupBox("Daily schedule")
+        daily_group = QGroupBox("Horario diario")
         daily_form = QFormLayout()
         self.check_in_hour_spin = QSpinBox()
         self.check_in_hour_spin.setRange(0, 23)
         self.check_in_hour_spin.setSuffix(":00 PT")
-        daily_form.addRow("Daily check-in time:", self.check_in_hour_spin)
-        daily_hint = QLabel("Uses a 24-hour clock in Pacific Time.")
+        daily_form.addRow("Hora de las diarias:", self.check_in_hour_spin)
+        daily_hint = QLabel("Formato de 24 horas, hora del Pacífico (PT).")
         daily_hint.setWordWrap(True)
         daily_hint.setStyleSheet(f"color: {C['muted']}; font-size: 13px;")
         daily_form.addRow("", daily_hint)
         daily_group.setLayout(daily_form)
         layout.addWidget(daily_group)
 
-        pwd_group = QGroupBox("Game login")
+        pwd_group = QGroupBox("Inicio de sesión del juego")
         pwd_outer = QVBoxLayout()
         pwd_help = QLabel(
-            "If the game logs you out, the bot can try to sign back in using this password. "
-            "Leave the password blank if you don't want that. "
-            "After a logout, the bot waits the number of minutes below before it tries to log in."
+            "Si el juego cierra tu sesión, el bot puede volver a entrar con esta contraseña. "
+            "Déjala vacía si no quieres que lo haga. "
+            "Tras cerrarse la sesión, el bot espera los minutos de abajo antes de intentar entrar."
         )
         pwd_help.setWordWrap(True)
         pwd_help.setStyleSheet(f"color: {C['muted']};")
@@ -2002,25 +2033,25 @@ class SettingsTab(QWidget):
         pwd_row.addWidget(QLabel("Password:"))
         self.password_edit = QLineEdit()
         self.password_edit.setEchoMode(QLineEdit.Password)
-        self.password_edit.setPlaceholderText("Same as in the game (optional)")
+        self.password_edit.setPlaceholderText("La misma del juego (opcional)")
         pwd_row.addWidget(self.password_edit)
         pwd_outer.addLayout(pwd_row)
         login_wait_form = QFormLayout()
         self.login_wait_spin = QSpinBox()
         self.login_wait_spin.setRange(1, 1440)
         self.login_wait_spin.setSuffix(" min")
-        login_wait_form.addRow("Minutes to wait after logout before login:", self.login_wait_spin)
+        login_wait_form.addRow("Minutos de espera antes de volver a entrar:", self.login_wait_spin)
         pwd_outer.addLayout(login_wait_form)
         pwd_group.setLayout(pwd_outer)
         layout.addWidget(pwd_group)
 
         actions = QHBoxLayout()
-        self.save_btn = QPushButton("Save")
+        self.save_btn = QPushButton("Guardar")
         self.save_btn.setStyleSheet(
             f"background-color: {C['running']}; color: white; font-weight: bold; padding: 7px 20px; border: none; border-radius: 6px;"
         )
         self.save_btn.clicked.connect(self.on_save)
-        self.reload_btn = QPushButton("Load saved")
+        self.reload_btn = QPushButton("Cargar guardado")
         self.reload_btn.setStyleSheet(
             f"background-color: {C['darker']}; color: {C['text']}; font-weight: bold; padding: 7px 20px; border: none; border-radius: 6px;"
         )
@@ -2034,7 +2065,7 @@ class SettingsTab(QWidget):
         self.status_label.setWordWrap(True)
         layout.addWidget(self.status_label)
 
-        footnote = QLabel("Already running a farmer? Stop it and press Start again so it picks up new settings.")
+        footnote = QLabel("¿Ya tienes un farmer en marcha? Detenlo y pulsa INICIAR otra vez para que use los ajustes nuevos.")
         footnote.setWordWrap(True)
         footnote.setStyleSheet(f"color: {C['dark']}; font-size: 13px;")
         layout.addWidget(footnote)
@@ -2064,7 +2095,7 @@ class SettingsTab(QWidget):
                 pw = legacy
         self.password_edit.setText("" if pw is None else str(pw))
         self.login_wait_spin.setValue(self._int_from_data(data, "minutes_to_wait_before_login"))
-        self.status_label.setText("Loaded saved settings.")
+        self.status_label.setText("Ajustes guardados cargados.")
         self.status_label.setStyleSheet(f"color: {C['muted']};")
 
     def on_save(self):
@@ -2083,11 +2114,11 @@ class SettingsTab(QWidget):
                 }
             )
             config.reload()
-            self.status_label.setText("Saved.")
+            self.status_label.setText("Guardado.")
             self.status_label.setStyleSheet("color: #10b981;")
             QTimer.singleShot(5000, lambda: self.status_label.setText(""))
         except Exception as e:
-            self.status_label.setText(f"Save failed: {e}")
+            self.status_label.setText(f"No se pudo guardar: {e}")
             self.status_label.setStyleSheet("color: #ef4444;")
 
     def on_test_notification(self):
@@ -2100,10 +2131,10 @@ class SettingsTab(QWidget):
 class FarmerTab(QWidget):
     _COLOR_TAG_RE = re.compile(r"<color=([^>]+)>(.*?)</color>", re.IGNORECASE | re.DOTALL)
     _LINE_COLOR_RULES = [
-        (re.compile(r"error|failed|exception|traceback|critical", re.I), "#ef4444"),
-        (re.compile(r"\bwarn(ing)?\b", re.I), "#f59e0b"),
-        (re.compile(r"success|complet|finished|victory|cleared|✓|✅", re.I), "#10b981"),
-        (re.compile(r"\b(info|start|launch|connect|running)\b", re.I), "#3b82f6"),
+        (re.compile(r"error|failed|exception|traceback|critical|fall[óo]|no se pudo", re.I), "#ef4444"),
+        (re.compile(r"\bwarn(ing)?\b|\baviso\b|\[warn\]", re.I), "#f59e0b"),
+        (re.compile(r"success|complet|finished|victory|cleared|éxito|victoria|terminad|✓|✅", re.I), "#10b981"),
+        (re.compile(r"\b(info|start|launch|connect|running|iniciad[oa]|conectad[oa]|en marcha)\b", re.I), "#3b82f6"),
         (re.compile(r"^\s*[>=\-#]{3,}"), "#4b5563"),
     ]
 
@@ -2148,7 +2179,7 @@ class FarmerTab(QWidget):
 
         # Arguments
         if self.farmer["args"]:
-            args_group = QGroupBox("Arguments")
+            args_group = QGroupBox("Opciones")
             args_group.setStyleSheet(
                 f"QGroupBox {{ margin-top: 21px; border: 1px solid {C['border']}; border-radius: 8px;"
                 f" font-size: 14px; font-weight: bold; color: {C['dim']}; padding: 8px; }}"
@@ -2241,21 +2272,21 @@ class FarmerTab(QWidget):
 
         # Action buttons
         btn_layout = QHBoxLayout()
-        self.start_btn = QPushButton("START")
+        self.start_btn = QPushButton("INICIAR")
         self.start_btn.setStyleSheet(BTN_START)
         self.start_btn.clicked.connect(self._on_start_clicked)
-        self.stop_btn = QPushButton("STOP")
+        self.stop_btn = QPushButton("DETENER")
         self.stop_btn.setStyleSheet(BTN_STOP)
         self.stop_btn.setEnabled(False)
         self.stop_btn.clicked.connect(self._on_stop_clicked)
-        self.pause_btn = QPushButton("PAUSE")
+        self.pause_btn = QPushButton("PAUSAR")
         self.pause_btn.setStyleSheet(BTN_PAUSE)
         self.pause_btn.setEnabled(False)
         self.pause_btn.clicked.connect(self._on_pause_clicked)
-        self.resize_btn = QPushButton("RESIZE")
+        self.resize_btn = QPushButton("AJUSTAR")
         self.resize_btn.setStyleSheet(BTN_RESIZE)
         self.resize_btn.clicked.connect(self._on_resize_clicked)
-        self.clear_btn = QPushButton("CLEAR")
+        self.clear_btn = QPushButton("LIMPIAR")
         self.clear_btn.setStyleSheet(BTN_CLEAR)
         self.clear_btn.clicked.connect(self._on_clear_clicked)
         for btn in (self.start_btn, self.stop_btn, self.pause_btn, self.resize_btn, self.clear_btn):
@@ -2335,17 +2366,17 @@ class FarmerTab(QWidget):
         left_lay = QVBoxLayout()
         left_lay.setSpacing(0)
         left_lay.setContentsMargins(0, 0, 20, 0)
-        left_lay.addWidget(section_label("CLEARS"))
+        left_lay.addWidget(section_label("COMPLETADAS"))
         left_lay.addSpacing(4)
         left_lay.addStretch()
         self._sp_clears_lbl, self._sp_clears_bar = make_bar_metric(
             left_lay, "Clears", "0", bar_max=100, bar_color=C["accent"]
         )
         left_lay.addStretch()
-        self._sp_pots_lbl, self._sp_pots_bar = make_bar_metric(left_lay, "Stamina Pots", "0", bar_color="#f59e0b")
+        self._sp_pots_lbl, self._sp_pots_bar = make_bar_metric(left_lay, "Pociones de estamina", "0", bar_color="#f59e0b")
         left_lay.addStretch()
         self._sp_uptime_lbl, self._sp_uptime_bar = make_bar_metric(
-            left_lay, "Uptime", "00:00:00", bar_max=_UPTIME_CYCLE_SECS, bar_color=C["blue"]
+            left_lay, "Tiempo activo", "00:00:00", bar_max=_UPTIME_CYCLE_SECS, bar_color=C["blue"]
         )
         left_lay.addStretch()
 
@@ -2361,20 +2392,20 @@ class FarmerTab(QWidget):
         right_lay.setContentsMargins(20, 0, 0, 0)
         right_lay.addWidget(section_label("INFO"))
         right_lay.addSpacing(4)
-        self._sp_last_clear_lbl = make_row(right_lay, "Last clear", "--")
-        self._sp_farming_lbl = make_row(right_lay, "Farming", self.farmer["name"])
+        self._sp_last_clear_lbl = make_row(right_lay, "Última completada", "--")
+        self._sp_farming_lbl = make_row(right_lay, "Farmeando", self.farmer["name"])
         right_lay.addSpacing(4)
-        self._sp_wins_lbl = make_row(right_lay, "Wins", "0")
+        self._sp_wins_lbl = make_row(right_lay, "Victorias", "0")
         self._sp_wins_lbl.setStyleSheet(
             "color: #10b981; font-size: 13px; font-weight: 600; background: transparent; border: none;"
         )
-        self._sp_loss_lbl = make_row(right_lay, "Loss", "0")
+        self._sp_loss_lbl = make_row(right_lay, "Derrotas", "0")
         self._sp_loss_lbl.setStyleSheet(
             "color: #ef4444; font-size: 13px; font-weight: 600; background: transparent; border: none;"
         )
-        self._sp_total_lbl = make_row(right_lay, "Total Runs", "0")
+        self._sp_total_lbl = make_row(right_lay, "Partidas totales", "0")
         self._sp_winrate_lbl, self._sp_winrate_bar = make_bar_metric(
-            right_lay, "Win Rate", "0%", bar_max=100, bar_color="#10b981"
+            right_lay, "% de victorias", "0%", bar_max=100, bar_color="#10b981"
         )
         right_lay.addStretch()
 
@@ -2391,18 +2422,18 @@ class FarmerTab(QWidget):
 
         if normalized_type == "silver":
             self.sa_chest_warning_label.setText(
-                "Warning: Selecting silver minimum can take a long time.\n"
-                "5% silver + 2% gold: ~15 retries per chest on average.\n"
-                "Estimated ~12-13 minutes per chest."
+                "Aviso: elegir plata como mínimo puede tardar mucho.\n"
+                "5% plata + 2% oro: ~15 intentos por cofre de media.\n"
+                "Unos 12-13 minutos por cofre."
             )
             self.sa_chest_warning_label.show()
             return
 
         if normalized_type == "gold":
             self.sa_chest_warning_label.setText(
-                "Warning: Selecting gold minimum is extremely time-consuming.\n"
-                "2% gold: ~50 retries per chest on average.\n"
-                "Estimated ~40 minutes per chest."
+                "Aviso: elegir oro como mínimo tarda muchísimo.\n"
+                "2% oro: ~50 intentos por cofre de media.\n"
+                "Unos 40 minutos por cofre."
             )
             self.sa_chest_warning_label.show()
             return
@@ -2601,10 +2632,10 @@ class FarmerTab(QWidget):
         self.stop_btn.setEnabled(running)
         self.pause_btn.setEnabled(running)
         if not running:
-            self.pause_btn.setText("PAUSE")
+            self.pause_btn.setText("PAUSAR")
 
     def _on_paused_changed(self, paused: bool):
-        self.pause_btn.setText("RESUME" if paused else "PAUSE")
+        self.pause_btn.setText("REANUDAR" if paused else "PAUSAR")
 
     def _refresh_session_progress(self):
         snapshot = self.controller.get_status_snapshot()
@@ -2688,9 +2719,9 @@ class FarmerTab(QWidget):
                 self.image_label.setPixmap(scaled)
                 self.image_label.setStyleSheet("border: 1px solid #252535; border-radius: 5px;")
             else:
-                self.image_label.setText(f"Failed to load image:\n{image_filename}")
+                self.image_label.setText(f"No se pudo cargar la imagen:\n{image_filename}")
         else:
-            self.image_label.setText(f"Image not found:\n{image_filename}")
+            self.image_label.setText(f"Imagen no encontrada:\n{image_filename}")
 
     def _refresh_whale_mode(self):
         """Update image and requirements when whale-mode checkbox changes."""
@@ -2830,7 +2861,7 @@ class FarmerTile(QFrame):
             self.status_dot.setStyleSheet("color: #10b981; font-size: 8px;")
             self.status_dot.show()
             self.status_text.setStyleSheet("font-size: 10px; color: #10b981;")
-            self.status_text.setText("Running")
+            self.status_text.setText("En marcha")
         else:
             self.status_dot.hide()
             self.status_text.setText("")
@@ -2921,7 +2952,7 @@ class DetailView(QWidget):
         bar_lay.setContentsMargins(18, 0, 18, 0)
         bar_lay.setSpacing(12)
 
-        back_btn = QPushButton("← Back")
+        back_btn = QPushButton("← Volver")
         back_btn.setStyleSheet(_BTN_BACK_STYLE)
         back_btn.clicked.connect(back_callback)
         bar_lay.addWidget(back_btn)
@@ -2947,7 +2978,7 @@ class DetailView(QWidget):
     def _on_running_changed(self, running: bool, pid: int):
         del pid
         if running:
-            self.running_lbl.setText("● Running")
+            self.running_lbl.setText("● En marcha")
         else:
             self.running_lbl.setText("")
 
@@ -2994,7 +3025,7 @@ class ListView(QWidget):
         self._list.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
 
         # Row 0: About
-        self._list.addItem(QListWidgetItem("  About"))
+        self._list.addItem(QListWidgetItem("  Acerca de"))
 
         # Rows 1+: farmers
         for i, farmer in enumerate(self._farmers):
@@ -3120,7 +3151,7 @@ _BTN_TOP_STYLE = f"""
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("AutoFarmers - 7DS Grand Cross")
+        self.setWindowTitle(f"{PROJECT_NAME} - 7DS Grand Cross")
         self.setGeometry(100, 100, 1200, 700)
         _icon_path = os.path.join(os.path.dirname(__file__), "..", "gui_images", "main.ico")
         self.setWindowIcon(QIcon(_icon_path))
@@ -3176,7 +3207,7 @@ class MainWindow(QMainWindow):
 
         top_lay.addStretch(1)
 
-        game_version_label = QLabel("Game Version:")
+        game_version_label = QLabel("Versión del juego:")
         game_version_label.setStyleSheet(f"color: {C['muted']};")
         top_lay.addWidget(game_version_label)
 
@@ -3184,29 +3215,29 @@ class MainWindow(QMainWindow):
         self._game_version_combo.addItem(GameVersion.GLOBAL.display_name, GameVersion.GLOBAL.value)
         self._game_version_combo.addItem(GameVersion.JAPAN.display_name, GameVersion.JAPAN.value)
         self._game_version_combo.setMinimumWidth(165)
-        self._game_version_combo.setToolTip("Choose which game client the next farmer will recognize.")
+        self._game_version_combo.setToolTip("Elige qué cliente del juego reconocerá el próximo farmer.")
         saved_index = self._game_version_combo.findData(self._saved_game_version.value)
         self._game_version_combo.setCurrentIndex(max(0, saved_index))
         self._game_version_combo.currentIndexChanged.connect(self._on_game_version_changed)
         top_lay.addWidget(self._game_version_combo)
 
-        self._view_toggle_btn = QPushButton("⊞  Grid")
+        self._view_toggle_btn = QPushButton("⊞  Cuadrícula")
         self._view_toggle_btn.setStyleSheet(_BTN_TOP_STYLE)
         self._view_toggle_btn.clicked.connect(self._toggle_view)
         top_lay.addWidget(self._view_toggle_btn)
 
-        _theme_label = "☀  Light" if _ACTIVE_THEME == "dark" else "🌙  Dark"
+        _theme_label = "☀  Claro" if _ACTIVE_THEME == "dark" else "🌙  Oscuro"
         self._theme_btn = QPushButton(_theme_label)
         self._theme_btn.setStyleSheet(_BTN_TOP_STYLE)
         self._theme_btn.clicked.connect(self._toggle_theme)
         top_lay.addWidget(self._theme_btn)
 
-        settings_btn = QPushButton("⚙ Settings")
+        settings_btn = QPushButton("⚙ Ajustes")
         settings_btn.setStyleSheet(_BTN_TOP_STYLE)
         settings_btn.clicked.connect(lambda: self._show_page("settings"))
         top_lay.addWidget(settings_btn)
 
-        about_btn = QPushButton("ℹ About")
+        about_btn = QPushButton("ℹ Acerca de")
         about_btn.setStyleSheet(_BTN_TOP_STYLE)
         about_btn.clicked.connect(lambda: self._show_page("about"))
         top_lay.addWidget(about_btn)
@@ -3254,17 +3285,17 @@ class MainWindow(QMainWindow):
             self._game_version_combo.blockSignals(False)
             QMessageBox.critical(
                 self,
-                "Game Version Save Failed",
-                f"Could not save the game version. The selection was restored.\n\n{exc}",
+                "No se pudo guardar la versión del juego",
+                f"No se pudo guardar la versión del juego. Se restauró la selección anterior.\n\n{exc}",
             )
 
     def _refresh_game_version_enabled(self, *_args) -> None:
         enabled = not any(controller.process is not None for controller in self._controllers.values())
         self._game_version_combo.setEnabled(enabled)
         if enabled:
-            self._game_version_combo.setToolTip("Choose which game client the next farmer will recognize.")
+            self._game_version_combo.setToolTip("Elige qué cliente del juego reconocerá el próximo farmer.")
         else:
-            self._game_version_combo.setToolTip("Stop all running farmers before changing the game version.")
+            self._game_version_combo.setToolTip("Detén todos los farmers antes de cambiar la versión del juego.")
 
     @property
     def settings_tab(self) -> "SettingsTab":
@@ -3287,14 +3318,14 @@ class MainWindow(QMainWindow):
     @property
     def settings_wrapper(self) -> QWidget:
         if self._settings_wrapper is None:
-            self._settings_wrapper = self._wrap_with_back_bar(self.settings_tab, "Settings")
+            self._settings_wrapper = self._wrap_with_back_bar(self.settings_tab, "Ajustes")
             self.stack.addWidget(self._settings_wrapper)
         return self._settings_wrapper
 
     @property
     def about_wrapper(self) -> QWidget:
         if self._about_wrapper is None:
-            self._about_wrapper = self._wrap_with_back_bar(self.about_tab, "About")
+            self._about_wrapper = self._wrap_with_back_bar(self.about_tab, "Acerca de")
             self.stack.addWidget(self._about_wrapper)
         return self._about_wrapper
 
@@ -3311,7 +3342,7 @@ class MainWindow(QMainWindow):
         bar_lay.setContentsMargins(18, 0, 18, 0)
         bar_lay.setSpacing(12)
 
-        back_btn = QPushButton("← Back")
+        back_btn = QPushButton("← Volver")
         back_btn.setStyleSheet(_BTN_BACK_STYLE)
         back_btn.clicked.connect(self._show_grid)
         bar_lay.addWidget(back_btn)
@@ -3350,7 +3381,7 @@ class MainWindow(QMainWindow):
         if self._update_available_popup_shown:
             return
         self._update_available_popup_shown = True
-        QMessageBox.information(self, "Update available", "Update available!")
+        QMessageBox.information(self, "Actualización disponible", "¡Hay una actualización disponible! Pulsa ACTUALIZAR en Acerca de.")
 
     def _on_manual_update_started(self) -> None:
         self._manual_update_running = True
@@ -3443,16 +3474,16 @@ class MainWindow(QMainWindow):
         if self._any_farmer_running():
             QMessageBox.information(
                 self,
-                "Theme Change Blocked",
-                "Stop all running farmers before changing the theme.",
+                "No se puede cambiar el tema",
+                "Detén todos los farmers antes de cambiar el tema.",
             )
             return
         _save_theme("light" if _ACTIVE_THEME == "dark" else "dark")
         if not _restart_application():
             QMessageBox.critical(
                 self,
-                "Theme Change Failed",
-                "The theme was saved, but the GUI could not be reopened automatically.",
+                "No se pudo cambiar el tema",
+                "El tema se guardó, pero la interfaz no se pudo volver a abrir sola.",
             )
             return
         QApplication.instance().quit()
@@ -3460,21 +3491,21 @@ class MainWindow(QMainWindow):
     def _toggle_view(self):
         if self._active_main_view == "list":
             self._active_main_view = "grid"
-            self._view_toggle_btn.setText("☰  List")
+            self._view_toggle_btn.setText("☰  Lista")
             self.stack.setCurrentWidget(self.grid_view)
         else:
             self._active_main_view = "list"
-            self._view_toggle_btn.setText("⊞  Grid")
+            self._view_toggle_btn.setText("⊞  Cuadrícula")
             self.list_view.show_about()
             self.stack.setCurrentWidget(self.list_view)
 
     def _show_grid(self):
         """Return to whichever main view (grid or list) the user had selected."""
         if self._active_main_view == "list":
-            self._view_toggle_btn.setText("⊞  Grid")
+            self._view_toggle_btn.setText("⊞  Cuadrícula")
             self.stack.setCurrentWidget(self.list_view)
         else:
-            self._view_toggle_btn.setText("☰  List")
+            self._view_toggle_btn.setText("☰  Lista")
             self.stack.setCurrentWidget(self.grid_view)
 
     def _ensure_detail_view(self, name: str) -> "DetailView":

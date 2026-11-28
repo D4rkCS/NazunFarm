@@ -95,7 +95,7 @@ class InduraFarmer(IDemonFarmer):
             self.invite_watcher = InviteWatcher(host_ip, link_port)
             print(f"INVITADO: esperaremos la invitación del anfitrión y pelearemos con el equipo {self.indura_team}.")
         else:
-            print(f"We'll farm {self.indura_difficulty} Indura with the {self.indura_team} team strategy!")
+            print(f"Farmearemos Indura en {self.indura_difficulty} con la estrategia del equipo {self.indura_team}.")
 
     @property
     def is_guest(self) -> bool:
@@ -114,7 +114,7 @@ class InduraFarmer(IDemonFarmer):
 
                 return InduraHumanBattleStrategy
             except Exception as exc:
-                print(f"[WARN] Human Indura strategy could not be loaded ({exc}). Falling back to fairies.")
+                print(f"[AVISO] No se pudo cargar la estrategia de humanos ({exc}). Se usará la de hadas (fairies).")
                 self.indura_team = "fairies"
                 return InduraBattleStrategy
 
@@ -133,17 +133,17 @@ class InduraFarmer(IDemonFarmer):
 
         if find(vio.demons_auto, screenshot):
             self.current_state = States.FIGHTING_DEMON
-            print("We're still fighting, we were wrong!")
+            print("Seguimos en la pelea.")
 
         if find(vio.preparation_incomplete, screenshot):
             self.current_state = States.READY_TO_FIGHT
-            print(f"Moving to {self.current_state}.")
+            print(f"Pasando al estado {self.current_state.name}.")
             return
 
         # If we see a 'CANCEL', we're already waiting for an invite
         if find(vio.cancel_realtime, screenshot):
             self.current_state = States.LOOKING_FOR_DEMON
-            print(f"Moving to {self.current_state}.")
+            print(f"Pasando al estado {self.current_state.name}.")
             return
 
         if self._handle_daily_reset_entrypoint(screenshot, window_location):
@@ -197,7 +197,7 @@ class InduraFarmer(IDemonFarmer):
 
         # 2. Difficulty card, swiping the cards if it isn't on screen yet
         if not self.select_difficulty(window_location):
-            print(f"Couldn't find the {self.indura_difficulty} card yet, retrying...")
+            print(f"Todavía no aparece la carta {self.indura_difficulty}, reintentando...")
             return
 
         # 3. Green OK -> we should land in the real-time waiting screen (CANCEL)
@@ -240,7 +240,7 @@ class InduraFarmer(IDemonFarmer):
 
         if find(vio.demons_auto, screenshot):
             self.current_state = States.FIGHTING_DEMON
-            print(f"Moving to {self.current_state}.")
+            print(f"Pasando al estado {self.current_state.name}.")
             return
 
         if (
@@ -249,7 +249,7 @@ class InduraFarmer(IDemonFarmer):
             or find(vio.lobby_set_team, screenshot, threshold=0.8)
         ):
             self.current_state = States.READY_TO_FIGHT
-            print(f"Moving to {self.current_state}.")
+            print(f"Pasando al estado {self.current_state.name}.")
             return
 
         # "<host> is inviting you to Death Match!" -> Accept Invitation
@@ -357,7 +357,7 @@ class InduraFarmer(IDemonFarmer):
             self.fighter.prepare_for_new_fight()
             self.indura_fight_thread = threading.Thread(target=self.fighter.run, daemon=True)
             self.indura_fight_thread.start()
-            print("Indura demon fighter started!")
+            print("¡Peleador de Indura iniciado!")
             IDemonFarmer.auto = True
             IDemonFarmer.sent_emoji = False
 
@@ -372,7 +372,7 @@ class InduraFarmer(IDemonFarmer):
 
     # ------------------------------------------------------------------ main loop
     def run(self):
-        print(f"Farming Indura, starting from {self.current_state}.")
+        print(f"Farmeando Indura, empezando en el estado {self.current_state.name}.")
 
         def fighting_demon_state():
             self.fighting_demon_state()

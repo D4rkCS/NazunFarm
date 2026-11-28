@@ -100,7 +100,7 @@ class InduraHostFarmer(IDemonFarmer):
 
         if find(vio.demons_auto, screenshot):
             self.current_state = HostStates.BATTLE
-            print(f"Moving to {self.current_state}.")
+            print(f"Pasando al estado {self.current_state.name}.")
             return
 
         if self._in_lobby(screenshot):
@@ -147,7 +147,7 @@ class InduraHostFarmer(IDemonFarmer):
         self._reset_lobby()
         self.link.clear()  # Signals from an older cycle must not start this one
         self.current_state = HostStates.LOBBY
-        print(f"Moving to {self.current_state}.")
+        print(f"Pasando al estado {self.current_state.name}.")
 
     @staticmethod
     def _in_lobby(screenshot) -> bool:
@@ -166,7 +166,7 @@ class InduraHostFarmer(IDemonFarmer):
 
         if find(vio.demons_auto, screenshot) or find(vio.skip, screenshot, threshold=0.6):
             self.current_state = HostStates.BATTLE
-            print(f"Moving to {self.current_state}.")
+            print(f"Pasando al estado {self.current_state.name}.")
             return
 
         # The guest's farmer also says READY over the LAN: a 2nd proof that it is in the lobby
