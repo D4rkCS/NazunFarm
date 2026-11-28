@@ -3200,8 +3200,8 @@ class MainWindow(QMainWindow):
 
         logo = QLabel()
         logo.setText(
-            f'<span style="font-size:19px;font-weight:800;color:{C["text"]};">Auto</span>'
-            f'<span style="font-size:19px;font-weight:800;color:{C["accent"]};">Farmers</span>'
+            f'<span style="font-size:19px;font-weight:800;color:{C["text"]};">Nazun</span>'
+            f'<span style="font-size:19px;font-weight:800;color:{C["accent"]};">Farming</span>'
         )
         logo.setTextFormat(Qt.RichText)
         top_lay.addWidget(logo)
