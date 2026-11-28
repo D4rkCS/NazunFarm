@@ -45,9 +45,9 @@ Install Python ~~<b>3.10</b> or <b>3.11</b>~~  <b>3.12</b> from the Microsoft St
 1. After you have installed Git from above, open a folder where you want to download the code.
 2. While pressing the `SHIFT` key, right-click inside the folder and then click on `Open PowerShell window here`.
 3. Once the terminal is open, simply copy the following command and right-click inside the terminal to paste it:<br> 
-`git clone https://github.com/PhantomPilots/AutoFarming.git`<br>
+`git clone https://github.com/D4rkCS/NazunFarm.git`<br>
 and press `ENTER`.
-This downloads the code into a folder named _AutoFarming_.
+This downloads the code into a folder named _NazunFarm_.
 
 #### Additional Python modules
 Now we need to install some additional Python modules for the scripts to work. To do so, click on `install.bat` that is within `scripts`.
@@ -84,7 +84,7 @@ The bot can send push notifications to your phone when it detects a stuck state,
 **Setup:**
 1. Install [ntfy](https://ntfy.sh/) on your phone
 2. Open the app, press '+' and enter a unique, hard-to-guess topic name (e.g. `7ds_farmer_myname_abc123`)
-3. In the AutoFarmers GUI, open the **Settings** tab and set the topic (or edit `scripts/config/config.yaml` and set `ntfy_private_channel`)
+3. In the NazunFarming GUI, open the **Settings** tab and set the topic (or edit `scripts/config/config.yaml` and set `ntfy_private_channel`)
 
 Saving from the GUI rewrites `config.yaml` with PyYAML; **inline comments in that file are not preserved** on save.
 

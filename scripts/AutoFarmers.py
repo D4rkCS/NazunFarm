@@ -12,7 +12,7 @@
 # ╚══════════════════════════════════════════════════════════════════════════╝
 # =============================================================================
 
-# AutoFarmers GUI (PyQt5)
+# NazunFarming GUI (PyQt5) — entry script kept as AutoFarmers.py
 # Dropdown + stacked pages for all farmer scripts, with argument fields, terminal output, and process control.
 
 import ctypes
@@ -1288,9 +1288,10 @@ PASSWORD_CLI_SCRIPTS = frozenset(
 
 
 # Project links shown in the About tab (the UPDATE button pulls from this repository: git remote "origin")
-PROJECT_NAME = "NazunFarm"
-PROJECT_REPO_URL = "https://github.com/D4rkCS/NazunFarm"
-PROJECT_GIT_URL = "https://github.com/D4rkCS/NazunFarm.git"
+PROJECT_NAME = "NazunFarming"  # Name shown in the GUI
+PROJECT_REPO_SLUG = "D4rkCS/NazunFarm"  # GitHub repository (owner/name): used to recognise and link it
+PROJECT_REPO_URL = f"https://github.com/{PROJECT_REPO_SLUG}"
+PROJECT_GIT_URL = f"https://github.com/{PROJECT_REPO_SLUG}.git"
 
 
 class AboutTab(QWidget):
@@ -1421,7 +1422,7 @@ class AboutTab(QWidget):
                     break
 
         if not image_loaded:
-            img_label.setText("🖼️ Interfaz de NazunFarm\n(imagen no encontrada)")
+            img_label.setText("🖼️ Interfaz de NazunFarming\n(imagen no encontrada)")
             img_label.setFixedSize(640, 360)
             img_label.setStyleSheet(
                 f"border: 1px solid {C['border']}; background: {C['panel2']}; color: {C['dark']}; border-radius: 8px; font-size: 14px;"
@@ -1467,7 +1468,7 @@ class AboutTab(QWidget):
         desc_label.setAlignment(Qt.AlignLeft)
         desc_label.setText(
             """
-<h3>🎮 NazunFarm para 7DS Grand Cross</h3>
+<h3>🎮 NazunFarming para 7DS Grand Cross</h3>
 <p>Colección de bots para automatizar el farmeo en Seven Deadly Sins: Grand Cross,
 con farmeo de Indura con 2 cuentas (anfitrión e invitado) conectadas por red o Tailscale.</p>
         """
@@ -1520,7 +1521,7 @@ con farmeo de Indura con 2 cuentas (anfitrión e invitado) conectadas por red o 
         cta_label.setText(
             "<p><em>Abre la pestaña de un farmer para configurarlo y ejecutarlo. "
             "Las actualizaciones (botón ACTUALIZAR) se descargan de "
-            f"<a href='{PROJECT_REPO_URL}' style='color: {C['accent']};'>github.com/D4rkCS/{PROJECT_NAME}</a>.</em></p>"
+            f"<a href='{PROJECT_REPO_URL}' style='color: {C['accent']};'>github.com/{PROJECT_REPO_SLUG}</a>.</em></p>"
             "<p style='font-size: 11px;'>Basado en AutoFarming de PhantomPilots (licencia MIT).</p>"
         )
         cta_label.setOpenExternalLinks(True)
@@ -1567,7 +1568,7 @@ con farmeo de Indura con 2 cuentas (anfitrión e invitado) conectadas por red o 
 
     def after_origin_url(self, exit_code):
         """Keep 'origin' if it already is our repository (any URL form, e.g. SSH); otherwise point it there."""
-        if exit_code == 0 and f"d4rkcs/{PROJECT_NAME.lower()}" in self._last_process_output.lower():
+        if exit_code == 0 and PROJECT_REPO_SLUG.lower() in self._last_process_output.lower():
             self._start_stash()
             return
         self.status_label.setText(f"🔄 Apuntando las actualizaciones a {PROJECT_NAME}...")

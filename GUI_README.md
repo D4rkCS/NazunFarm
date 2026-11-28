@@ -1,6 +1,6 @@
-# AutoFarmers GUI
+# NazunFarming GUI
 
-A beautiful graphical user interface for the AutoFarmers project that provides easy access to all farming scripts for 7DS Grand Cross.
+A beautiful graphical user interface for the NazunFarming project that provides easy access to all farming scripts for 7DS Grand Cross.
 
 ## Features
 
@@ -18,7 +18,7 @@ A beautiful graphical user interface for the AutoFarmers project that provides e
 ### Starting the GUI
 
 1. **Open PowerShell as Administrator**: Right-click on the Start menu and select "Windows PowerShell (Admin)"
-2. **Navigate to the scripts folder**: Copy the path to your AutoFarmers folder and add `\scripts` to the end
+2. **Navigate to the scripts folder**: Copy the path to your NazunFarming folder and add `\scripts` to the end
 3. **Run the GUI**: Type `python AutoFarmers.py` and press Enter
 
 ### Using the Interface
@@ -52,7 +52,7 @@ A beautiful graphical user interface for the AutoFarmers project that provides e
 ### Requirements
 
 - **Python 3.10 or 3.11**: Download from Microsoft Store (recommended) or python.org
-- **All AutoFarmers Dependencies**: Run `python -m pip install -r requirements.txt` in the main `AutoFarmers/` folder
+- **All NazunFarming Dependencies**: Run `python -m pip install -r requirements.txt` in the main `NazunFarm/` folder
 
 ### Important Notes
 

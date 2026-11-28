@@ -184,7 +184,7 @@ class ScreenRecorder:
         origin = press["origin"]
         gx, gy, inside = self.to_game(press["x"], press["y"], origin)
         if not inside:
-            return  # Clicks outside the game (e.g. on the AutoFarmers window) are ignored
+            return  # Clicks outside the game (e.g. on the NazunFarming window) are ignored
 
         ex, ey, _ = self.to_game(x, y, origin)
         is_drag = abs(ex - gx) + abs(ey - gy) >= DRAG_MIN_PIXELS

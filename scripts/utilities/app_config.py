@@ -1,7 +1,7 @@
 """Lightweight GUI-facing helpers extracted from utilities.utilities.
 
 This module is deliberately kept dependency-light (only stdlib + yaml + requests)
-so the AutoFarmers GUI can import it at startup without dragging in cv2, sklearn,
+so the NazunFarming GUI can import it at startup without dragging in cv2, sklearn,
 numpy, pyautogui, dill, or the ~470 image reads triggered by vision_images.
 """
 
@@ -198,11 +198,11 @@ def test_ntfy_connection() -> tuple[bool, str]:
     """POST a one-line test message synchronously; returns (success, message for UI)."""
     channel = (config.get("ntfy_private_channel") or "").strip()
     if not channel:
-        return False, "Set a topic and save, or leave empty to disable notifications."
+        return False, "Escribe un tema y guarda, o déjalo vacío para no recibir notificaciones."
     try:
         url = f"https://ntfy.sh/{channel}"
-        resp = requests.post(url, data=b"AutoFarmers: test notification", timeout=10)
+        resp = requests.post(url, data="NazunFarming: notificación de prueba".encode("utf-8"), timeout=10)
         resp.raise_for_status()
-        return True, "Test notification sent."
+        return True, "Notificación de prueba enviada."
     except requests.RequestException as e:
-        return False, f"Failed to send: {e}"
+        return False, f"No se pudo enviar: {e}"
