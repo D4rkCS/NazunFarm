@@ -213,6 +213,12 @@ class InduraFarmer(IDemonFarmer):
             if find_and_click(card, screenshot, window_location, threshold=0.8, sleep_time=0.5):
                 return True
 
+            # Only swipe while the "Real-time Join Request" window is open: without it, the swipe start point
+            # lands on the Death Match "Indura of Retribution" card and enters Indura as if we were the host
+            if not find(vio.rt_join_request_title, screenshot, threshold=0.8):
+                print("La ventana 'Real-time Join Request' ya no está abierta; no deslizamos y volvemos a empezar.")
+                return False
+
             start, end = self._SWIPE_LEFT if swipe_direction == "left" else self._SWIPE_RIGHT
             drag_im(start, end, window_location)
             time.sleep(1)
