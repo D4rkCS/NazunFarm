@@ -1,6 +1,9 @@
 """Indura 2-account strategy, HOST side (account 1).
 
 Cycle:
+    0. Only after the daily reset: Death Match is locked ("Death Match Unlocked 0%"). Enter -> Summoning Battle
+       -> Auto Clear (Auto Use Settings, MAX, Start Auto Clear!) -> close "Quest Info". The game then goes back to
+       the Death Match screen by itself.
     1. Battle -> Daily -> Death Match -> Indura of Retribution -> difficulty card -> "Proceed to Death Match?" OK
     2. Lobby: invite the only player in Favorites and keep the panel open until it shows "Participating"
     3. Press our "Preparation Complete". "Death Match Start" only appears once BOTH players are ready: press it
@@ -18,7 +21,7 @@ from utilities.demon_farming_logic import IDemonFarmer
 from utilities.general_farmer_interface import IFarmer
 from utilities.indura_link import DEFAULT_PORT, LinkServer
 from utilities.logging_utils import LoggerWrapper
-from utilities.utilities import capture_window, find, find_and_click, press_key
+from utilities.utilities import capture_window, click_im, find, find_and_click, press_key
 
 logger = LoggerWrapper(name="InduraHostLogger", log_to_file=False)
 
@@ -79,6 +82,9 @@ class InduraHostFarmer(IDemonFarmer):
 
         self._reset_lobby()
         self.wait_started_at = time.time()
+        # Until when we're unlocking Death Match (set when the locked screen shows up after the daily reset)
+        self.unlocking_until = 0.0
+        self.auto_clear_started_at = 0.0
         print(f"ANFITRIÓN: abriremos Indura en {indura_difficulty} e invitaremos al favorito.")
 
     def exit_message(self):
@@ -112,6 +118,10 @@ class InduraHostFarmer(IDemonFarmer):
                 logger.info("We entered the daily reset state!")
             return
 
+        # Death Match locked (daily reset): unlock it with an Auto Clear of Summoning Battle
+        if self._unlock_death_match(screenshot, window_location):
+            return
+
         # "Proceed to Death Match?" -> OK
         if find(vio.indura_proceed_dialog, screenshot, threshold=0.8):
             # Long wait: during the loading the stage is still visible and must not be clicked again
@@ -141,6 +151,64 @@ class InduraHostFarmer(IDemonFarmer):
 
         # Tavern -> Battle
         find_and_click(vio.battle_menu, screenshot, window_location, threshold=0.6, sleep_time=1)
+
+    # ------------------------------------------------------------------ 0. unlock Death Match
+    # From the centre of the "Auto Use Settings" text to its checkbox
+    _AUTO_USE_CHECKBOX_OFFSET = (-86, 0)
+
+    def _unlock_death_match(self, screenshot, window_location) -> bool:
+        """Handle the Summoning Battle screens that unlock Death Match. True if this step acted (or is waiting)."""
+        now = time.time()
+
+        # "Quest Info" pop-up (the daily Summoning Battle quest completed): close it
+        if find_and_click(vio.quest_info_popup, screenshot, window_location, threshold=0.8, sleep_time=1.5):
+            return True
+
+        # Locked screen: "Death Match Unlocked 0%" -> Enter
+        if find(vio.death_match_locked, screenshot, threshold=0.8):
+            if now >= self.unlocking_until:
+                print("Death Match está bloqueado (reinicio diario). Desbloqueándolo con Summoning Battle...")
+            self.unlocking_until = now + 600
+            find_and_click(vio.death_match_locked_enter, screenshot, window_location, threshold=0.8, sleep_time=3)
+            return True
+
+        if now >= self.unlocking_until:
+            return False
+
+        # Back on the Death Match screen: unlocked
+        if find(vio.indura_death_match_card, screenshot, threshold=0.8):
+            print("Death Match desbloqueado.")
+            self.unlocking_until = 0.0
+            return False
+
+        # Auto Clear window: "Auto Use Settings" checked -> MAX -> Start Auto Clear!
+        label = vio.auto_clear_use_settings_label.find(screenshot, threshold=0.8)
+        if label.size:
+            if not find(vio.auto_clear_use_settings_checked, screenshot, threshold=0.85):
+                x, y, w, h = label[0] if label.ndim > 1 else label
+                box = (
+                    int(x + w / 2 + self._AUTO_USE_CHECKBOX_OFFSET[0]),
+                    int(y + h / 2 + self._AUTO_USE_CHECKBOX_OFFSET[1]),
+                )
+                click_im(box, window_location)
+                time.sleep(1)
+                return True
+            find_and_click(vio.auto_clear_max, screenshot, window_location, threshold=0.8, sleep_time=0.5)
+            screenshot, window_location = capture_window()
+            if find_and_click(vio.auto_clear_start, screenshot, window_location, threshold=0.8, sleep_time=3):
+                self.auto_clear_started_at = time.time()
+                print("Auto Clear de Summoning Battle iniciado.")
+            return True
+
+        # Summoning Battle team screen -> Auto Clear. Not again for a minute after starting one: the button stays
+        # visible behind the ticket animation and a 2nd press would launch another Auto Clear
+        if now - self.auto_clear_started_at > 60 and find_and_click(
+            vio.summoning_auto_clear, screenshot, window_location, threshold=0.8, sleep_time=1.5
+        ):
+            return True
+
+        # Results / animations: the game returns to Death Match by itself, don't click anything meanwhile
+        return True
 
     # ------------------------------------------------------------------ 2-3. lobby
     def _enter_lobby(self):
