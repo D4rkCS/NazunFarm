@@ -357,10 +357,19 @@ APP_STYLESHEET = _make_stylesheet()
 
 # Farmer requirements displayed in the GUI.
 REQUIREMENTS = {
-    "Demon Farmer": """
-<p>If multiple demons are selected, the bot will rotate between them every 2h.</p>
+    "Indura Farmer": """
+<p>Farms Indura in real-time demon fights, playing the cards with its own fighter.</p>
+<p><strong>Modos:</strong><br>
+• <code>normal</code>: busca peleas en tiempo real (Join Real-time)<br>
+• <code>anfitrion</code> (cuenta 1): abre Indura, invita a tu único Favorito, se rinde y espera la señal del invitado<br>
+• <code>invitado</code> (cuenta 2): acepta la invitación, pelea y avisa al anfitrión (escribe su IP)<br>
+Prueba primero la conexión con la pestaña <em>Indura Enlace (prueba)</em>.</p>
 <p><strong>Indura Humans:</strong><br>
 • Team: SJW/Ban/Sho/Roxy/Freyr (pick any 3), any 4th (Mikasa preferred)<br>
+    """,
+    "Demon Farmer": """
+<p>If multiple demons are selected, the bot will rotate between them every 2h.</p>
+<p>Indura has its own tab: <strong>Indura Farmer</strong>.</p>
     """,
     "Bird Floor 4": """
 <p><strong>Requirements:</strong><br>
@@ -462,6 +471,25 @@ the file <code>run_game.png</code> by it.
     "Auto Clear Farmer": """
 <p>This Farmer will just spend as many skip tickets as you specify on any activity that allows so.</p>
     """,
+    "Grabar pantalla": """
+<p><strong>Grabar pantalla</strong> registra tu recorrido en el juego para poder replicarlo en un farmer.</p>
+<p><strong>Cómo usarlo:</strong><br>
+• Abre el juego y pulsa START (la ventana se ajusta al tamaño del bot)<br>
+• Haz tu recorrido normal en el juego: clics, arrastres, rueda del ratón, Esc<br>
+• Pulsa STOP cuando termines</p>
+<p>Se guarda en <code>scripts/recordings/&lt;fecha-hora&gt;/</code>: capturas del juego, los clics marcados
+y <code>events.jsonl</code> con cada acción. Las letras y números que escribas NO se graban.</p>
+    """,
+    "Indura Enlace (prueba)": """
+<p>Prueba la conexión entre las dos PCs de la estrategia Indura con 2 cuentas.</p>
+<p><strong>Cómo usarlo:</strong><br>
+• PC de la cuenta 1 (anfitrión): elige <code>anfitrion</code> y pulsa START. Anota su IP:<br>
+&nbsp;&nbsp;– misma casa/red: la que empieza por 192.168. o 10.<br>
+&nbsp;&nbsp;– lugares distintos con Tailscale: la que empieza por 100. (o el nombre del equipo en Tailscale)<br>
+• PC de la cuenta 2 (invitado): elige <code>invitado</code>, escribe esa IP y pulsa START<br>
+• Si Windows pregunta por el firewall en la PC anfitriona, permite redes privadas<br>
+• Máquinas virtuales: red en modo "Adaptador puente" (Bridged), o instala Tailscale dentro de la VM</p>
+    """,
     "Daily Quests Farmer": """
 <p><strong>Requirements:</strong><br>
 • START runs daily quests immediately from the standard daily mission flow<br>
@@ -478,6 +506,7 @@ WHALE_MODE_CONFIG = {
 }
 
 FARMER_IMAGES = {
+    "Indura Farmer": "indura_farmer.jpg",
     "Demon Farmer": "demon_farmer.jpg",
     "Demonic Beast Rotation": "db_rotation_farmer.jpg",
     "Bird Farmer": "bird_farmer.jpg",
@@ -529,8 +558,8 @@ DAILY_PVP_ARG = {
 
 FARMERS = [
     {
-        "name": "Demon Farmer",
-        "script": "DemonFarmer.py",
+        "name": "Indura Farmer",
+        "script": "InduraFarmer.py",
         "image_log_subdirs": ["demons"],
         "args": [
             {
@@ -546,14 +575,52 @@ FARMERS = [
                 "type": "dropdown",
                 "choices": ["fairies", "humans"],
                 "default": "humans",
+                "visible_when": {"--mode": ["normal", "invitado"]},  # The host doesn't fight
             },
+            {
+                "name": "--mode",
+                "label": "Modo",
+                "type": "dropdown",
+                "choices": ["normal", "anfitrion", "invitado"],
+                "default": "normal",
+            },
+            {
+                "name": "--host-ip",
+                "label": "IP del anfitrión",
+                "type": "text",
+                "default": "",
+                "visible_when": {"--mode": ["invitado"]},
+            },
+            {
+                "name": "--link-port",
+                "label": "Puerto enlace",
+                "type": "text",
+                "default": "50505",
+                "visible_when": {"--mode": ["anfitrion", "invitado"]},
+            },
+            {
+                "name": "--time-to-sleep",
+                "label": "Wait before Accept (s)",
+                "type": "text",
+                "default": "9.3",
+                "visible_when": {"--mode": ["normal"]},  # Only for real-time invites
+            },
+            {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
+            DAILY_PVP_ARG,
+        ],
+    },
+    {
+        "name": "Demon Farmer",
+        "script": "DemonFarmer.py",
+        "image_log_subdirs": ["demons"],
+        "args": [
             {
                 "name": "--demons-to-farm",
                 "label": "Demons to Farm",
                 "type": "multiselect",
-                "choices": ["indura_demon", "og_demon", "bell_demon", "red_demon", "gray_demon", "crimson_demon"],
-                "labels": ["Indura Demon", "OG Demon", "Bell Demon", "Red Demon", "Gray Demon", "Crimson Demon"],
-                "default": ["indura_demon"],
+                "choices": ["og_demon", "bell_demon", "red_demon", "gray_demon", "crimson_demon"],
+                "labels": ["OG Demon", "Bell Demon", "Red Demon", "Gray Demon", "Crimson Demon"],
+                "default": ["og_demon"],
             },
             {"name": "--time-to-sleep", "label": "Wait before Accept (s)", "type": "text", "default": "9.3"},
             {"name": "--do-dailies", "label": "Do Dailies (2am PST)", "type": "checkbox", "default": True},
@@ -768,6 +835,28 @@ FARMERS = [
         "name": "Auto Clear Farmer",
         "script": "AutoClearFarmer.py",
         "args": [{"name": "--max-tickets", "label": "Max tickets", "type": "text", "default": "50"}],
+    },
+    {
+        "name": "Indura Enlace (prueba)",
+        "script": "InduraLinkTest.py",
+        "args": [
+            {
+                "name": "--role",
+                "label": "Esta PC es",
+                "type": "dropdown",
+                "choices": ["anfitrion", "invitado"],
+                "default": "anfitrion",
+            },
+            {"name": "--host-ip", "label": "IP del anfitrión (solo invitado)", "type": "text", "default": ""},
+            {"name": "--port", "label": "Puerto", "type": "text", "default": "50505"},
+        ],
+    },
+    {
+        "name": "Grabar pantalla",
+        "script": "ScreenRecorder.py",
+        "args": [
+            {"name": "--interval", "label": "Captura cada (s)", "type": "text", "default": "1.0"},
+        ],
     },
 ]
 
@@ -1189,6 +1278,7 @@ PASSWORD_CLI_SCRIPTS = frozenset(
         "DogsFarmer.py",
         "DogsFloor4Farmer.py",
         "DemonFarmer.py",
+        "InduraFarmer.py",
         "GuildBossFarmer.py",
         "GoldFarmer.py",
         "RatFarmer.py",
@@ -1217,7 +1307,8 @@ class AboutTab(QWidget):
         ("Accounts Farmer", ("accountsfarmer.py", "accounts_farming", "accounts.yaml")),
         ("Daily Quests Farmer", ("dailyquestsfarmer.py", "daily_farming", "/dailies/")),
         ("Equipment Farmer", ("equipmentfarmer.py", "equipment")),
-        ("Demon Farmer", ("demonfarmer.py", "demon_farming", "demons/", "indura_")),
+        ("Indura Farmer", ("indurafarmer.py", "indura_")),
+        ("Demon Farmer", ("demonfarmer.py", "demon_farming", "demons/")),
         ("Dogs Farmer", ("dogsfarmer.py", "dogs_farming", "dogs_fighter", "dogs_fighting", "/dogs/")),
         ("Deer Farmer", ("deerfarmer.py", "deer_farming", "deer_fighter", "deer_fighting", "/deer/")),
         ("Bird Farmer", ("birdfarmer.py", "bird_farming", "bird_fighter", "/bird")),
@@ -2105,6 +2196,14 @@ class FarmerTab(QWidget):
             args_group.setLayout(args_layout)
             panel.addWidget(args_group)
 
+            # Fields shown only for some values of another field (arg["visible_when"])
+            self._args_layout = args_layout
+            for controller_name in {n for a in self.farmer["args"] for n in a.get("visible_when", {})}:
+                controller_widget = self.arg_widgets.get(controller_name)
+                if isinstance(controller_widget, QComboBox):
+                    controller_widget.currentTextChanged.connect(self._refresh_conditional_args)
+            self._refresh_conditional_args()
+
             if self.farmer["name"] == "SA Coin Dungeon Farmer":
                 self.sa_chest_warning_label = QLabel()
                 self.sa_chest_warning_label.setWordWrap(True)
@@ -2355,6 +2454,26 @@ class FarmerTab(QWidget):
         else:
             widget.textChanged.connect(lambda value, n=name: self.controller.set_arg_value(n, value))
 
+    def _refresh_conditional_args(self, *_):
+        """Show/hide the fields that declare `visible_when` ({controlling arg: [values that show it]})."""
+        layout = getattr(self, "_args_layout", None)
+        if layout is None:
+            return
+        for arg in self.farmer["args"]:
+            condition = arg.get("visible_when")
+            widget = self.arg_widgets.get(arg["name"])
+            if not condition or widget is None:
+                continue
+            visible = True
+            for controller_name, allowed in condition.items():
+                controller_widget = self.arg_widgets.get(controller_name)
+                if isinstance(controller_widget, QComboBox) and controller_widget.currentText() not in allowed:
+                    visible = False
+            widget.setVisible(visible)
+            label = layout.labelForField(widget)
+            if label is not None:
+                label.setVisible(visible)
+
     def _sync_arg_widgets(self, values):
         self._syncing_arg_widgets = True
         try:
@@ -2387,6 +2506,7 @@ class FarmerTab(QWidget):
         if self.farmer["name"] == "SA Coin Dungeon Farmer" and "--min-chest-type" in self.arg_widgets:
             self.update_sa_chest_warning(self.arg_widgets["--min-chest-type"].currentText())
         self._refresh_whale_mode()
+        self._refresh_conditional_args()
 
     def _append_terminal_centered(self, text):
         """Insert text centered in the terminal (used for the initial welcome message)."""

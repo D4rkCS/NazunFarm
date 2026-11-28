@@ -392,6 +392,46 @@ mini_king = Vision("demons\\mini_king.png")
 mini_heal = Vision("demons\\mini_heal.png")
 mini_beta_buf = Vision("demons\\mini_beta_buf.png")
 indura_tier = Vision("demons\\indura_tier.png")  # For phase 2 of Chaos!
+# New Indura menu path: Battle -> Daily -> Death Match -> Join Real-time -> Indura tab -> difficulty -> OK
+daily_tab = Vision("daily.png", image_name="daily_tab")
+death_match = Vision("demons_menu.png", image_name="death_match")
+indura_death_match_card = Vision("indura_icon.png", image_name="indura_death_match_card")
+rt_join_request_title = Vision("demons\\indura\\rt_join_request_title.png", image_name="rt_join_request_title")
+rt_join_ok = Vision("demons\\indura\\rt_ok_button.png", image_name="rt_join_ok")
+indura_extreme_card = Vision("demons\\indura\\indura_extreme.png", image_name="indura_extreme_card")
+indura_hell_card = Vision("demons\\indura\\indura_hell.png", image_name="indura_hell_card")
+indura_chaos_card = Vision("demons\\chaos.png", image_name="indura_chaos_card")
+# Indura 2-account strategy, HOST side: Death Match -> Indura stage -> difficulty -> lobby -> invite favorite
+indura_stage_title = Vision("demons\\indura\\host\\stage_title.png", image_name="indura_stage_title")
+indura_stage_extreme = Vision("demons\\indura\\host\\stage_extreme.png", image_name="indura_stage_extreme")
+indura_stage_hell = Vision("demons\\indura\\host\\stage_hell.png", image_name="indura_stage_hell")
+indura_stage_chaos = Vision("demons\\indura\\host\\stage_chaos.png", image_name="indura_stage_chaos")
+indura_proceed_dialog = Vision("demons\\indura\\host\\proceed_txt.png", image_name="indura_proceed_dialog")
+lobby_invite_button = Vision("demons\\indura\\host\\invite_hex.png", image_name="lobby_invite_button")
+invite_favorites_tab = MultiVision(
+    "demons\\indura\\host\\fav_tab_off.png",  # grey star: Favorites tab not selected yet
+    "demons\\indura\\host\\fav_tab.png",
+    image_name="invite_favorites_tab",
+)
+invite_favorites_title = Vision("demons\\indura\\host\\fav_title.png", image_name="invite_favorites_title")
+invite_friend_button = Vision("demons\\indura\\host\\fav_invite_btn.png", image_name="invite_friend_button")
+invite_friend_inviting = Vision("demons\\indura\\host\\fav_inviting.png", image_name="invite_friend_inviting")
+invite_close = Vision("demons\\indura\\host\\close_x.png", image_name="invite_close")
+death_match_start = Vision("demons\\indura\\host\\dm_start.png", image_name="death_match_start")
+abandon_battle_dialog = Vision("demons\\indura\\host\\abandon_txt.png", image_name="abandon_battle_dialog")
+forfeit_party_dialog = Vision("demons\\indura\\host\\forfeit_party_txt.png", image_name="forfeit_party_dialog")
+invite_friend_participating = Vision(
+    "demons\\indura\\host\\fav_participating.png", image_name="invite_friend_participating"
+)
+lobby_set_team = Vision("demons\\indura\\host\\set_team.png", image_name="lobby_set_team")
+lobby_cancel_preparation = Vision("demons\\indura\\host\\cancel_prep.png", image_name="lobby_cancel_preparation")
+# Indura 2-account strategy, GUEST side: Inbox -> Invites -> Indura invite 'Accept' -> 'Accept Invitation'
+inbox_icon = Vision("demons\\indura\\guest\\inbox_icon.png", image_name="inbox_icon")
+inbox_invites_tab = Vision("demons\\indura\\guest\\invites_tab.png", image_name="inbox_invites_tab")
+invite_row_indura = Vision("demons\\indura\\guest\\invite_row_indura.png", image_name="invite_row_indura")
+invite_row_accept = Vision("demons\\indura\\guest\\invite_row_accept.png", image_name="invite_row_accept")
+invite_popup_death_match = Vision("demons\\indura\\guest\\popup_death_match.png", image_name="invite_popup_death_match")
+invite_popup_accept = Vision("demons\\indura\\guest\\popup_accept.png", image_name="invite_popup_accept")
 alpha_ult = Vision("demons\\alpha_ult.png")
 alpha_buff = Vision("demons\\alpha_buff.png")
 lance_att = Vision("demons\\lance_att.png")

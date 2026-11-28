@@ -15,3 +15,5 @@ analysis_outputs/
 AutoFarmers.spec
 ground_classifier_analysis.py
 AGENTS.md
+scripts/recordings/
+!scripts/InduraLinkTest.py
